@@ -83,7 +83,9 @@ Sync: the designer pulls player coinages, reviews them, and pushes a signed bund
 
 ## Releases
 
-The engine-only archive (the interpreter, English data, and package templates — no example language) is [tongueworks-engine-v1.0.0.zip](https://github.com/GeminoLibi/tongueworks/releases/download/v1.0.0/tongueworks-engine-v1.0.0.zip) on the [v1.0.0](https://github.com/GeminoLibi/tongueworks/releases/tag/v1.0.0) release. Verify the download with the sha256 published in the release notes.
+The engine-only archive (the interpreter, English data, and package templates — no example language) is [tongueworks-engine-v1.0.0.zip](https://github.com/GeminoLibi/tongueworks/releases/download/v1.0.0/tongueworks-engine-v1.0.0.zip) on the [v1.0.0](https://github.com/GeminoLibi/tongueworks/releases/tag/v1.0.0) release.
+
+sha256: `ac3cd0f0637cbe611f44bbda255049a93259e625ab0eefc9ca196e8334b1de23`
 
 ## Repository layout
 

@@ -13,8 +13,8 @@ ENG = os.path.join(ROOT, "engine")
 OUT = os.path.join(ROOT, "skills", "tongueworks-engine")
 DELIM = "CONLANG_EOF"
 PART_LIMIT = 42000
-ENGINE_URL = os.environ.get("TONGUEWORKS_ENGINE_URL", "")
-ENGINE_SHA256 = os.environ.get("TONGUEWORKS_ENGINE_SHA256", "")
+ENGINE_URL = os.environ.get("TONGUEWORKS_ENGINE_URL", "https://github.com/GeminoLibi/tongueworks/releases/download/v1.0.0/tongueworks-engine-v1.0.0.zip")
+ENGINE_SHA256 = os.environ.get("TONGUEWORKS_ENGINE_SHA256", "ac3cd0f0637cbe611f44bbda255049a93259e625ab0eefc9ca196e8334b1de23")
 
 
 def files():
