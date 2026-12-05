@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Tongueworks {{LANG_NAME}} translation server — stdlib only, no AI, no internet.
+
+    python3 server.py                 # http://127.0.0.1:8787
+    HOST=0.0.0.0 PORT=9000 python3 server.py
+
+Env: CONLANG_API_KEY (require X-API-Key), CONLANG_CORS (e.g. * or https://mygame.example),
+     CONLANG_SYNC_KEY (HMAC key for POST /sync bundles), CONLANG_SYNC_ALLOW_URL=1, CONLANG_RATE_PER_MIN (600).
+"""
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import conlang  # noqa: E402
+
+if __name__ == "__main__":
+    slug = os.environ.get("CONLANG_LANG", "{{SLUG}}")
+    conlang.serve(os.path.join(HERE, "languages", slug),
+                  host=os.environ.get("HOST", "127.0.0.1"), port=int(os.environ.get("PORT", "8787")))

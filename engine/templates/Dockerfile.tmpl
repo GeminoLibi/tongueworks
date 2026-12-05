@@ -1,0 +1,11 @@
+# Tongueworks {{LANG_NAME}} translation server. No dependencies beyond Python 3.
+FROM python:3.12-slim
+WORKDIR /app
+COPY . /app
+ENV HOST=0.0.0.0 PORT=8787 CONLANG_LANG={{SLUG}} PYTHONUNBUFFERED=1
+EXPOSE 8787
+# Keep the growing lexicon across container restarts:
+#   docker run -p 8787:8787 -v {{SLUG}}-lexicon:/app/languages/{{SLUG}} {{SLUG}}-tongueworks
+VOLUME ["/app/languages/{{SLUG}}"]
+HEALTHCHECK CMD python3 -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8787/health',timeout=3)" || exit 1
+CMD ["python3", "server.py"]

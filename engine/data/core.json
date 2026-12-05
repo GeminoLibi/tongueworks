@@ -1,0 +1,14 @@
+{
+ "_about": "Starter lexicon seeded at onboarding: a Swadesh-style core plus a small media/game set. Format gloss:POS. Grammatical words (pronouns, particles) are seeded separately by the engine.",
+ "swadesh": "this:DET that:DET here:ADV there:ADV all:DET many:DET some:DET few:DET other:ADJ one:NUM two:NUM three:NUM four:NUM five:NUM big:ADJ long:ADJ wide:ADJ thick:ADJ heavy:ADJ small:ADJ short:ADJ narrow:ADJ thin:ADJ woman:N man:N person:N child:N wife:N husband:N mother:N father:N animal:N fish:N bird:N dog:N snake:N worm:N tree:N forest:N stick:N fruit:N seed:N leaf:N root:N bark:N flower:N grass:N rope:N skin:N meat:N blood:N bone:N fat:N egg:N horn:N tail:N feather:N hair:N head:N ear:N eye:N nose:N mouth:N tooth:N tongue:N nail:N foot:N leg:N knee:N hand:N wing:N belly:N guts:N neck:N back:N breast:N heart:N liver:N drink:V eat:V bite:V suck:V spit:V vomit:V blow:V breathe:V laugh:V see:V hear:V know:V think:V smell:V fear:V sleep:V live:V die:V kill:V fight:V hunt:V hit:V cut:V split:V stab:V scratch:V dig:V swim:V fly:V walk:V come:V lie:V sit:V stand:V turn:V fall:V give:V hold:V squeeze:V rub:V wash:V pull:V push:V throw:V tie:V sew:V count:V say:V sing:V play:V float:V flow:V freeze:V swell:V sun:N moon:N star:N water:N rain:N river:N lake:N sea:N salt:N stone:N sand:N dust:N earth:N cloud:N fog:N sky:N wind:N snow:N ice:N smoke:N fire:N ash:N burn:V road:N mountain:N red:ADJ green:ADJ yellow:ADJ white:ADJ black:ADJ night:N day:N year:N warm:ADJ cold:ADJ full:ADJ new:ADJ old:ADJ good:ADJ bad:ADJ rotten:ADJ dirty:ADJ straight:ADJ round:ADJ sharp:ADJ dull:ADJ smooth:ADJ wet:ADJ dry:ADJ correct:ADJ near:ADJ far:ADJ right:ADJ left:ADJ name:N",
+ "media": "friend:N enemy:N chief:N war:N sword:N axe:N shield:N gold:N home:N food:N dawn:N game:N make:V go:V attack:V want:V have:V return:V soon:ADV strong:ADJ weak:ADJ loud:ADJ honor:N iron:N metal:N shape:V god:N spirit:N magic:N speak:V hello:INTJ goodbye:INTJ thanks:INTJ yes:INTJ no:INTJ now:ADV today:ADV tomorrow:ADV yesterday:ADV ten:NUM hundred:NUM thousand:NUM six:NUM seven:NUM eight:NUM nine:NUM",
+ "samples": [
+  "Hello friend.",
+  "The sun is hot.",
+  "I see the river.",
+  "We will eat meat tomorrow.",
+  "Where is the chief?",
+  "They did not come.",
+  "Give me water."
+ ]
+}

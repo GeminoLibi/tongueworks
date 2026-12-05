@@ -1,0 +1,5 @@
+@echo off
+REM One-line start: double-click or run.bat, then open http://127.0.0.1:8787/
+cd /d "%~dp0"
+python server.py %*
+if errorlevel 9009 py -3 server.py %*

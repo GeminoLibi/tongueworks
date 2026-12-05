@@ -1,0 +1,6 @@
+{
+ "name": "Vetari",
+ "culture": "The Vetari are a highly technical, logical engineering civilization of orbital foundries. They value precision, verifiable knowledge and exact measurement; ambiguity is considered rude.",
+ "traits": ["technical"],
+ "notes": {"rationale": ["Onboarding choice: kept the engine's technical recommendations (VSO, base-12, evidentials)."]}
+}

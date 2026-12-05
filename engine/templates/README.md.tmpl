@@ -1,0 +1,30 @@
+# {{LANG_NAME}} — Tongueworks plug-and-play package (v{{VERSION}})
+
+A complete, self-contained **Tongueworks** translator for the constructed language **{{LANG_NAME}}**. It runs on any machine
+with Python 3.8+ and needs no internet, no AI and no pip installs.
+
+```
+./run.sh            # macOS / Linux
+run.bat             # Windows
+docker build -t {{SLUG}}-tongueworks . && docker run -p 8787:8787 -v {{SLUG}}-lexicon:/app/languages/{{SLUG}} {{SLUG}}-tongueworks
+```
+
+Open http://127.0.0.1:8787/ to try it in a browser, or call the JSON API (see **INTEGRATION.md**).
+
+| File | What it is |
+|---|---|
+| `server.py`, `run.sh`, `run.bat`, `Dockerfile` | start the HTTP API + web demo |
+| `conlang.py`, `english.py`, `data/` | the deterministic engine + bundled English and word-building data |
+| `languages/{{SLUG}}/spec.json` | the grammar and sound rules |
+| `languages/{{SLUG}}/lexicon.json` | the shared, growing dictionary (back this up) |
+| `languages/{{SLUG}}/review_queue.json` | words players caused the engine to coin, waiting for review |
+| `languages/{{SLUG}}/GRAMMAR.md`, `DICTIONARY.md` | human-readable references for learning the language |
+| `INTEGRATION.md` | copy-paste snippets: curl, Python, JS, Unity C#, Godot, Lua |
+
+**How it grows:** when a player types a word the language does not have, the engine coins it on the spot,
+deterministically, from the language's own roots and sound rules. It saves the word, and every later player
+gets the same word. New words are marked `provisional`. The language's designer (a Tongueworks bot, or a human) 
+reviews them and pushes improvements back with `POST /sync`. Words players already used are never lost: if a
+reviewed form replaces one, the old form is kept as an alias, so old chat logs still read correctly.
+
+Tongueworks engine {{ENGINE_VERSION}}. CLI: `python3 tongueworks.py --help` (or `python3 conlang.py --help`).

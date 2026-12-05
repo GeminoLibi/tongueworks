@@ -1,0 +1,27 @@
+{
+ "name": "Orcish",
+ "culture": "Clan-based orc war-bands of the red steppes. They value strength, honor and loud deeds. They raid, forge crude iron, and settle disputes by fighting. Speech is shouted across battlefields and around forge-fires; elders keep oral sagas.",
+ "traits": ["warlike"],
+ "phonology": {
+  "stress": "initial",
+  "script": "runic"
+ },
+ "morphology": {
+  "compound_clip": true,
+  "max_compound_syllables": 3
+ },
+ "syntax": {
+  "word_order": "SOV",
+  "adjective": "after",
+  "genitive": "before",
+  "question": "particle_final",
+  "time_first": true
+ },
+ "register": {
+  "abbreviation": "first_syllables"
+ },
+ "notes": {
+  "rationale": ["Onboarding choice: kept the engine's warlike recommendations; the user asked for blunt, shoutable words and runic script."],
+  "examples": ["We attack at dawn!", "The chief is strong.", "The blacksmith forged a sword for the chief."]
+ }
+}

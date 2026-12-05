@@ -1,0 +1,45 @@
+$ curl -s http://127.0.0.1:18787/health
+{"ok": true, "language": "orcish", "name": "Orcish", "version": "1.0.0", "revision": 19, "entries": 307, "review_queue": 0, "engine": "1.0.0", "auth": false}
+
+$ curl -s -X POST http://127.0.0.1:18787/translate -d '{"text":"We attack at dawn!","speaker_id":"p1"}'
+{"native": "ᚲᚢᛁᛏᚢᛒᛚᚲᛉᚲ ᛗᚢᚨ ᚲᛉᛏᚨ!", "romanized": "Gakhrasugog tad gord!", "gloss": "dawn-LOC we attack", "new_words": [], "revision": 19}
+
+# a sentence with NEW words, first from speaker p7, then from p9 (same forms come back):
+$ curl -s -X POST http://127.0.0.1:18787/translate -d '{"text":"The troll shaman cursed our camp.","speaker_id":"p7"}'
+{"romanized": "Gamgoznakpekom tadug taktushughag rutshokhash.", "gloss": "troll.shaman we-GEN camp-ACC curse-PST", "revision": 19}
+   new_words: ['troll=gam (fresh root)', 'shaman=goznakpekom (decomposition table)', 'troll shaman=gamgoznakpekom (compound of gloss words)', 'sleep=taktush (NMLZ from existing V)', 'camp=taktushugh (decomposition table)', 'curse=rutshokh (fresh root)']
+$ curl -s -X POST http://127.0.0.1:18787/translate -d '{"text":"The troll shaman cursed our camp.","speaker_id":"p9"}'
+{"romanized": "Gamgoznakpekom tadug taktushughag rutshokhash.", "gloss": "troll.shaman we-GEN camp-ACC curse-PST", "revision": 20}
+   new_words: []
+
+$ curl -s -X POST http://127.0.0.1:18787/translate -d '{"text":"lol gg, brb","register":"slang"}'
+{"native": "ᛖᛚᛗᛉᚷ ᛏᛉᛃᚨᛚ ᚲᛉᛗᚲᛚᛏᛜ.", "romanized": "Shutogh roldu gotgurz.", "gloss": "lol gg brb"}
+
+$ curl -s 'http://127.0.0.1:18787/lookup?q=shaman'
+[{'gloss': 'shaman', 'form': 'goznakpekom', 'status': 'provisional', 'speaker': 'p7'}]
+
+$ curl -s 'http://127.0.0.1:18787/reverse?text=Gakhrasugog%20tad%20gord'
+dawn-LOC we attack => we attack at dawn
+
+$ curl -s http://127.0.0.1:18787/queue
+6 provisional: ['camp=taktushugh by p7', 'curse=rutshokh by p7', 'shaman=goznakpekom by p7', 'sleep=taktush by p7', 'troll=gam by p7', 'troll shaman=gamgoznakpekom by p7']
+$ curl -s -o /dev/null -w '%{http_code} %{content_type}' http://127.0.0.1:18787/   (web demo page)
+200 text/html; charset=utf-8
+
+# --- sync: bot pulls players' words, reviews, pushes a signed bundle back ---
+$ CONLANG_SYNC_KEY=*** conlang.py pull orcish --server http://127.0.0.1:18787
+merged into the bot copy: ['troll', 'shaman', 'troll shaman', 'sleep', 'camp', 'curse']
+# meanwhile a player coins another word on the live server:
+Rek hakug erzagag 'emash. | goblin I-GEN gold-ACC steal-PST | new: ['goblin=rek', "steal='em"]
+# bot review pass (engine commands only):
+curse = lomnakpek [bad + speak]  old forms kept: rutshokh
+approved: troll, shaman, troll shaman, camp, sleep
+$ CONLANG_SYNC_KEY=*** conlang.py push orcish --server http://127.0.0.1:18787
+updated: ['troll', 'shaman', 'troll shaman', 'sleep', 'camp', 'curse'] | aliased: ['curse: rutshokh -> lomnakpek'] | server-only words kept: 2
+# after sync: goblin (coined during review) survived; curse uses the reviewed form; the OLD form still reverse-translates:
+[('goblin', 'rek', 'provisional')]
+Gamgoznakpekom tadug taktushughag lomnakpekash. | troll.shaman we-GEN camp-ACC curse-PST
+$ curl -s 'http://127.0.0.1:18787/reverse?text=Gamgoznakpekom tadug taktushughag rutshokhash'
+troll.shaman we-GEN camp-ACC curse-PST => troll shaman curse (past) our camp ['old form rutshokh (now lomnakpek)']
+# an unsigned push is refused:
+error: HTTP Error 403: Forbidden {"error": "bad bundle signature"}

@@ -1,0 +1,917 @@
+{
+ "_about": "Culture-trait -> language recommendation table. The bot does the cultural reasoning; this table makes the defaults concrete and explainable. Numeric maps are additive deltas on the base weights (<=0 removes the sound). 'precision' is summed across traits: <=-1 low, 0..1 medium, >=2 high. 'set' overrides dotted spec keys (later traits win; conflicts are reported).",
+ "base": {
+  "consonants": {
+   "p": 2,
+   "b": 2,
+   "t": 3,
+   "d": 2,
+   "k": 3,
+   "g": 2,
+   "m": 3,
+   "n": 3,
+   "f": 1,
+   "v": 1,
+   "s": 3,
+   "z": 1,
+   "sh": 1,
+   "h": 1,
+   "r": 3,
+   "l": 3,
+   "w": 1,
+   "y": 1,
+   "ch": 1,
+   "j": 1,
+   "th": 1
+  },
+  "vowels": {
+   "a": 3,
+   "e": 3,
+   "i": 3,
+   "o": 2,
+   "u": 2
+  },
+  "templates": {
+   "CV": 3,
+   "CVC": 3,
+   "V": 1,
+   "VC": 1
+  },
+  "coda_exclude": [
+   "h",
+   "w",
+   "y",
+   "j",
+   "ch"
+  ],
+  "onset_exclude": [
+   "ng"
+  ],
+  "onset_clusters": [],
+  "coda_clusters": [],
+  "bans": [],
+  "allow_hiatus": false,
+  "stress": "penultimate",
+  "script": "latin",
+  "root_syllables": {
+   "1": 3,
+   "2": 4,
+   "3": 1
+  },
+  "affix_shapes": {
+   "suffix": {
+    "VC": 3,
+    "V": 1
+   },
+   "prefix": {
+    "CV": 3
+   }
+  },
+  "no_geminates": true
+ },
+ "precision_tiers": {
+  "low": {
+   "cases": [
+    "NOM",
+    "ACC",
+    "GEN",
+    "LOC"
+   ],
+   "tenses": [
+    "PST",
+    "NPST"
+   ],
+   "aspects": [],
+   "evidentials": [],
+   "numbers": [
+    "SG",
+    "PL"
+   ],
+   "plural_after_numerals": false,
+   "gender_pronouns": false,
+   "agreement": "none",
+   "summary": "few obligatory distinctions; context does the work; blunt and fast to say"
+  },
+  "medium": {
+   "cases": [
+    "NOM",
+    "ACC",
+    "GEN",
+    "DAT",
+    "LOC",
+    "INS"
+   ],
+   "tenses": [
+    "PST",
+    "PRS",
+    "FUT"
+   ],
+   "aspects": [
+    "PROG",
+    "PERF"
+   ],
+   "evidentials": [],
+   "numbers": [
+    "SG",
+    "PL"
+   ],
+   "plural_after_numerals": false,
+   "gender_pronouns": true,
+   "agreement": "none",
+   "summary": "a balanced, natural-language level of detail"
+  },
+  "high": {
+   "cases": [
+    "NOM",
+    "ACC",
+    "GEN",
+    "DAT",
+    "LOC",
+    "INS",
+    "ABL",
+    "ALL",
+    "COM",
+    "BEN"
+   ],
+   "tenses": [
+    "PST",
+    "PRS",
+    "FUT"
+   ],
+   "aspects": [
+    "PROG",
+    "PERF"
+   ],
+   "evidentials": [
+    "DIR",
+    "REP",
+    "INF"
+   ],
+   "numbers": [
+    "SG",
+    "DU",
+    "PL"
+   ],
+   "plural_after_numerals": true,
+   "gender_pronouns": true,
+   "agreement": "person",
+   "summary": "every relation is marked; verbs state how the speaker knows; exact number (dual) always marked"
+  }
+ },
+ "traits": {
+  "warlike": {
+   "keywords": [
+    "war",
+    "warlike",
+    "warrior",
+    "battle",
+    "fight",
+    "raid",
+    "conquest",
+    "conquer",
+    "blood",
+    "horde",
+    "brutal",
+    "violent",
+    "savage",
+    "berserker",
+    "orc",
+    "orcish",
+    "barbarian",
+    "clan",
+    "martial"
+   ],
+   "precision": -1,
+   "consonants": {
+    "g": 4,
+    "k": 3,
+    "r": 3,
+    "z": 2,
+    "gh": 3,
+    "kh": 2,
+    "d": 2,
+    "b": 2,
+    "t": 1,
+    "sh": 1,
+    "'": 1,
+    "l": -2,
+    "y": -1,
+    "w": -1,
+    "f": -1,
+    "th": -1,
+    "v": -1,
+    "j": -1,
+    "ch": -1,
+    "p": -1
+   },
+   "vowels": {
+    "a": 3,
+    "o": 2,
+    "u": 3,
+    "i": -2,
+    "e": -2
+   },
+   "templates": {
+    "CVC": 5,
+    "CVCC": 2,
+    "CV": -1,
+    "V": -1
+   },
+   "onset_clusters": [
+    "gr",
+    "kr",
+    "br",
+    "dr",
+    "gn"
+   ],
+   "coda_clusters": [
+    "rk",
+    "rg",
+    "rz",
+    "nk",
+    "kt",
+    "rd",
+    "zg"
+   ],
+   "root_syllables": {
+    "1": 3,
+    "2": 0,
+    "3": -1
+   },
+   "affix_shapes": {
+    "suffix": {
+     "VC": 3,
+     "V": -1
+    }
+   },
+   "set": {
+    "syntax.word_order": "SOV",
+    "syntax.time_first": true,
+    "syntax.adjective": "after",
+    "syntax.question": "particle_final",
+    "register.abbreviation": "first_syllables",
+    "morphology.compound_clip": true,
+    "morphology.max_compound_syllables": 3,
+    "morphology.copula": "zero_present",
+    "morphology.articles": "none",
+    "morphology.negation": "particle",
+    "phonology.stress": "initial",
+    "phonology.script": "runic",
+    "register.levels": [
+     "casual",
+     "formal",
+     "slang"
+    ],
+    "register.formal": {
+     "pronoun": false,
+     "verb_affix": true
+    }
+   },
+   "rationale": [
+    "Blunt stops (g, k, d, b) and harsh fricatives (gh, kh, z) dominate; few liquids or glides, so words land like blows.",
+    "Closed, heavy syllables (CVC, CVCC) and initial stress make words short and shoutable across a battlefield.",
+    "Low precision: only two tenses (past / not-past) and four cases. A war-band does not need a future tense to say 'we attack at dawn'.",
+    "No articles, a dropped present-tense copula ('chief strong'), and compounds clipped short.",
+    "Slang is clipped to first syllables, like a war cry ('Lok-tar'), not spelled out as initials."
+   ]
+  },
+  "technical": {
+   "keywords": [
+    "tech",
+    "technical",
+    "technology",
+    "technological",
+    "machine",
+    "engineer",
+    "engineering",
+    "science",
+    "scientific",
+    "precise",
+    "precision",
+    "logical",
+    "logic",
+    "computer",
+    "cyber",
+    "android",
+    "robot",
+    "rational",
+    "advanced",
+    "mathematical",
+    "synthetic",
+    "ai"
+   ],
+   "precision": 3,
+   "consonants": {
+    "t": 3,
+    "k": 2,
+    "s": 2,
+    "n": 2,
+    "l": 2,
+    "v": 2,
+    "ts": 2,
+    "z": 1,
+    "x": 0,
+    "g": -1,
+    "b": -1,
+    "h": -1,
+    "j": -1,
+    "ch": -1,
+    "r": -1,
+    "w": -1,
+    "sh": -1
+   },
+   "vowels": {
+    "i": 3,
+    "e": 2,
+    "a": 0,
+    "o": 0,
+    "u": -1,
+    "ii": 1,
+    "ee": 1
+   },
+   "templates": {
+    "CV": 4,
+    "CVC": 1,
+    "V": -1,
+    "VC": -1
+   },
+   "onset_clusters": [],
+   "coda_clusters": [],
+   "root_syllables": {
+    "1": -2,
+    "2": 1,
+    "3": 2
+   },
+   "affix_shapes": {
+    "suffix": {
+     "VC": 1,
+     "CV": 2
+    }
+   },
+   "set": {
+    "syntax.word_order": "VSO",
+    "syntax.time_first": false,
+    "syntax.adjective": "after",
+    "syntax.genitive": "after",
+    "syntax.adposition": "preposition",
+    "syntax.question": "particle_initial",
+    "syntax.modal_position": "before_verb",
+    "morphology.compound_head": "initial",
+    "morphology.compound_clip": false,
+    "morphology.articles": "definite_suffix",
+    "morphology.copula": "verb",
+    "morphology.negation": "prefix",
+    "morphology.number_base": 12,
+    "register.abbreviation": "initials",
+    "phonology.stress": "penultimate",
+    "phonology.script": "latin",
+    "register.levels": [
+     "casual",
+     "formal",
+     "slang"
+    ],
+    "register.formal": {
+     "pronoun": true,
+     "verb_affix": true
+    }
+   },
+   "rationale": [
+    "Crisp, clearly distinguished sounds (t, k, s, n, l, v, ts) and bright vowels (i, e) - nothing mumbled, every segment easy to tell apart.",
+    "Mostly open CV syllables and longer, regular roots: words are built like identifiers.",
+    "High precision: ten cases, three tenses plus aspect, a dual number, subject agreement, and evidential suffixes that say whether the speaker observed, was told, or inferred something.",
+    "Verb-first (VSO) order: the operation comes before its operands, like a function call. Modifiers follow the head, like namespaced fields.",
+    "Base-12 numerals (more exact fractions). Slang becomes initialisms, the way engineers name everything with acronyms."
+   ]
+  },
+  "mystical": {
+   "keywords": [
+    "mystic",
+    "mystical",
+    "magic",
+    "magical",
+    "arcane",
+    "spirit",
+    "spiritual",
+    "ethereal",
+    "fey",
+    "fae",
+    "divine",
+    "ancient",
+    "elder",
+    "dream",
+    "oracle",
+    "priestly",
+    "celestial"
+   ],
+   "precision": 0,
+   "consonants": {
+    "l": 3,
+    "th": 2,
+    "sh": 2,
+    "y": 2,
+    "m": 1,
+    "n": 1,
+    "v": 1,
+    "h": 1,
+    "k": -2,
+    "g": -1,
+    "t": -1,
+    "p": -1,
+    "b": -1
+   },
+   "vowels": {
+    "a": 1,
+    "e": 2,
+    "i": 1,
+    "aa": 1,
+    "ee": 1,
+    "ai": 1
+   },
+   "templates": {
+    "CV": 3,
+    "V": 1,
+    "CVC": -1
+   },
+   "root_syllables": {
+    "1": -1,
+    "2": 1,
+    "3": 2
+   },
+   "set": {
+    "syntax.word_order": "OSV",
+    "register.abbreviation": "none",
+    "phonology.stress": "penultimate",
+    "morphology.evidential_override": [
+     "DIR",
+     "REP",
+     "INF"
+    ]
+   },
+   "rationale": [
+    "Flowing sonorants (l, m, n, y) and soft fricatives (th, sh), with long vowels: the language sounds sung rather than spoken.",
+    "Rare OSV order puts the object of attention first, so it sounds ritual and strange.",
+    "Evidentials are kept even at medium precision: in a world of spirits, how you know something matters.",
+    "No abbreviations. Slang stays full poetic compounds."
+   ]
+  },
+  "mercantile": {
+   "keywords": [
+    "merchant",
+    "mercantile",
+    "trade",
+    "trader",
+    "trading",
+    "commerce",
+    "market",
+    "coin",
+    "guild",
+    "bargain",
+    "haggle",
+    "rich",
+    "banker"
+   ],
+   "precision": 1,
+   "consonants": {
+    "p": 1,
+    "b": 1,
+    "m": 1,
+    "n": 1,
+    "s": 1,
+    "r": 1,
+    "l": 1
+   },
+   "vowels": {
+    "a": 1,
+    "e": 1,
+    "o": 1
+   },
+   "templates": {
+    "CV": 2,
+    "CVC": 1
+   },
+   "set": {
+    "syntax.word_order": "SVO",
+    "register.abbreviation": "clip",
+    "register.levels": [
+     "casual",
+     "formal",
+     "slang"
+    ],
+    "register.formal": {
+     "pronoun": true,
+     "verb_affix": true
+    }
+   },
+   "rationale": [
+    "An easy, learnable trade tongue with balanced sounds that foreigners can say.",
+    "SVO, plain morphology and a formal register for contracts.",
+    "Slang is clipped ('clip' rule), like market shorthand."
+   ]
+  },
+  "nomadic": {
+   "keywords": [
+    "nomad",
+    "nomadic",
+    "steppe",
+    "horse",
+    "herder",
+    "caravan",
+    "wander",
+    "roaming",
+    "migratory",
+    "desert",
+    "tribal"
+   ],
+   "precision": 0,
+   "consonants": {
+    "kh": 2,
+    "q": 2,
+    "h": 1,
+    "sh": 1,
+    "y": 1,
+    "ch": 1
+   },
+   "vowels": {
+    "a": 2,
+    "u": 1,
+    "aa": 1
+   },
+   "set": {
+    "syntax.word_order": "SOV",
+    "morphology.cases_add": [
+     "ABL",
+     "ALL"
+    ],
+    "register.abbreviation": "first_syllables"
+   },
+   "rationale": [
+    "Rich motion cases (from/towards) because travel is life.",
+    "Back fricatives (kh, q) suit open-air speech."
+   ]
+  },
+  "aquatic": {
+   "keywords": [
+    "aquatic",
+    "sea",
+    "ocean",
+    "water",
+    "merfolk",
+    "mermaid",
+    "underwater",
+    "fish",
+    "tide",
+    "coral",
+    "deep"
+   ],
+   "precision": 0,
+   "consonants": {
+    "l": 2,
+    "w": 2,
+    "m": 1,
+    "n": 1,
+    "h": 1,
+    "b": -1,
+    "g": -1,
+    "t": -1,
+    "k": -1
+   },
+   "vowels": {
+    "u": 2,
+    "o": 2,
+    "oo": 1,
+    "uu": 1
+   },
+   "templates": {
+    "CV": 2,
+    "V": 2,
+    "VC": -1,
+    "CVC": -2
+   },
+   "set": {
+    "phonology.allow_hiatus": true,
+    "syntax.word_order": "VOS",
+    "register.abbreviation": "clip"
+   },
+   "rationale": [
+    "Rounded vowels, sonorants and glides with few stops: sounds that carry through water.",
+    "Vowel sequences (hiatus) are allowed, so words flow like currents."
+   ]
+  },
+  "hive_mind": {
+   "keywords": [
+    "hive",
+    "swarm",
+    "insectoid",
+    "collective",
+    "colony",
+    "drone",
+    "queen-mind",
+    "bug",
+    "arachnid"
+   ],
+   "precision": 1,
+   "consonants": {
+    "z": 3,
+    "k": 2,
+    "t": 1,
+    "ts": 2,
+    "s": 2,
+    "'": 2,
+    "l": -2,
+    "r": -1
+   },
+   "vowels": {
+    "i": 2,
+    "e": -1,
+    "o": -1
+   },
+   "templates": {
+    "CVC": 2,
+    "CV": 1
+   },
+   "set": {
+    "morphology.alignment": "ergative-absolutive",
+    "morphology.gender_pronouns": false,
+    "syntax.word_order": "OVS",
+    "register.abbreviation": "initials"
+   },
+   "rationale": [
+    "Buzzing sibilants and clicks (z, ts, glottal ').",
+    "Ergative alignment: the affected thing (the patient) is the grammatical centre, not the individual who acts.",
+    "No gender in pronouns."
+   ]
+  },
+  "aristocratic": {
+   "keywords": [
+    "noble",
+    "aristocratic",
+    "court",
+    "royal",
+    "imperial",
+    "elegant",
+    "refined",
+    "courtly",
+    "high elf",
+    "etiquette",
+    "caste"
+   ],
+   "precision": 1,
+   "consonants": {
+    "l": 2,
+    "r": 1,
+    "v": 1,
+    "s": 1,
+    "th": 1,
+    "k": -1,
+    "g": -1
+   },
+   "vowels": {
+    "e": 1,
+    "i": 1,
+    "ae": 1
+   },
+   "set": {
+    "register.levels": [
+     "casual",
+     "formal",
+     "slang"
+    ],
+    "register.formal": {
+     "pronoun": true,
+     "verb_affix": true
+    },
+    "register.abbreviation": "none",
+    "syntax.word_order": "SOV"
+   },
+   "rationale": [
+    "Formality is grammar: honorific verb forms and a distinct formal 'you'.",
+    "No slang abbreviations, which are beneath them. Slang stays full compounds."
+   ]
+  },
+  "primal": {
+   "keywords": [
+    "primal",
+    "feral",
+    "beast",
+    "bestial",
+    "wild",
+    "animal",
+    "tribal",
+    "caveman",
+    "primitive",
+    "savage"
+   ],
+   "precision": -1,
+   "consonants": {
+    "g": 2,
+    "r": 2,
+    "h": 2,
+    "m": 1,
+    "b": 1,
+    "gh": 1
+   },
+   "vowels": {
+    "a": 2,
+    "u": 2,
+    "o": 1
+   },
+   "templates": {
+    "CV": 2,
+    "CVC": 2
+   },
+   "root_syllables": {
+    "1": 2,
+    "3": -1
+   },
+   "set": {
+    "morphology.articles": "none",
+    "morphology.copula": "zero",
+    "register.abbreviation": "first_syllables"
+   },
+   "rationale": [
+    "Short guttural roots and reduplication-friendly CV syllables.",
+    "No copula: 'wolf big'."
+   ]
+  },
+  "sylvan": {
+   "keywords": [
+    "elf",
+    "elven",
+    "elvish",
+    "forest",
+    "sylvan",
+    "woodland",
+    "druid",
+    "nature",
+    "fey",
+    "tree"
+   ],
+   "precision": 1,
+   "consonants": {
+    "l": 3,
+    "n": 1,
+    "th": 2,
+    "r": 1,
+    "v": 1,
+    "f": 1,
+    "k": -1,
+    "g": -2,
+    "z": -1
+   },
+   "vowels": {
+    "e": 2,
+    "i": 2,
+    "a": 1,
+    "ae": 1,
+    "ai": 1
+   },
+   "templates": {
+    "CV": 3,
+    "CVC": 1
+   },
+   "root_syllables": {
+    "2": 1,
+    "3": 1
+   },
+   "set": {
+    "syntax.adjective": "after",
+    "register.abbreviation": "none"
+   },
+   "rationale": [
+    "Liquid, light sounds (l, th, v) and front vowels.",
+    "Long flowing roots. No abbreviations: they have time."
+   ]
+  },
+  "subterranean": {
+   "keywords": [
+    "dwarf",
+    "dwarven",
+    "underground",
+    "mine",
+    "miner",
+    "cave",
+    "subterranean",
+    "stone",
+    "mountain",
+    "forge",
+    "smith"
+   ],
+   "precision": 1,
+   "consonants": {
+    "k": 2,
+    "d": 2,
+    "r": 2,
+    "z": 1,
+    "kh": 2,
+    "g": 1,
+    "th": 1
+   },
+   "vowels": {
+    "a": 1,
+    "u": 2,
+    "o": 1
+   },
+   "templates": {
+    "CVC": 3,
+    "CVCC": 2
+   },
+   "coda_clusters": [
+    "rk",
+    "rd",
+    "nd",
+    "zd",
+    "kt"
+   ],
+   "set": {
+    "syntax.word_order": "SOV",
+    "register.abbreviation": "first_syllables"
+   },
+   "rationale": [
+    "Hard consonant clusters like hammer strikes (rk, rd, zd).",
+    "Precise enough for craft-lore."
+   ]
+  },
+  "undead": {
+   "keywords": [
+    "undead",
+    "necro",
+    "necromantic",
+    "lich",
+    "ghoul",
+    "zombie",
+    "vampire",
+    "death",
+    "grave",
+    "dead"
+   ],
+   "precision": 0,
+   "consonants": {
+    "s": 2,
+    "sh": 2,
+    "h": 2,
+    "th": 1,
+    "z": 1,
+    "m": -1
+   },
+   "vowels": {
+    "a": -1,
+    "o": 1,
+    "u": 1
+   },
+   "set": {
+    "morphology.tenses_override": [
+     "PST",
+     "NPST"
+    ],
+    "register.abbreviation": "initials"
+   },
+   "rationale": [
+    "Hissing, breathy consonants.",
+    "For the timeless dead only past versus not-past matters."
+   ]
+  },
+  "trickster": {
+   "keywords": [
+    "goblin",
+    "gnome",
+    "trickster",
+    "imp",
+    "kobold",
+    "thief",
+    "sneaky",
+    "chaotic",
+    "mischief",
+    "scavenger"
+   ],
+   "precision": -1,
+   "consonants": {
+    "z": 2,
+    "k": 2,
+    "p": 2,
+    "ch": 1,
+    "sh": 1,
+    "g": 1
+   },
+   "vowels": {
+    "i": 2,
+    "e": 1
+   },
+   "templates": {
+    "CV": 2,
+    "CVC": 2
+   },
+   "root_syllables": {
+    "1": 2,
+    "2": 1
+   },
+   "set": {
+    "register.abbreviation": "initials",
+    "syntax.word_order": "SVO"
+   },
+   "rationale": [
+    "Quick, clicky, high-front-vowel sounds.",
+    "They love acronyms and jargon."
+   ]
+  }
+ }
+}

@@ -1,0 +1,6649 @@
+{
+ "format": "conlang-lexicon/1",
+ "slug": "orcish",
+ "revision": 22,
+ "entries": {
+  "w_25b8f3fe25": {
+   "id": "w_25b8f3fe25",
+   "gloss": "i",
+   "pos": "PRON",
+   "form": "hak",
+   "ipa": "hak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f6a69ca9fa": {
+   "id": "w_f6a69ca9fa",
+   "gloss": "you",
+   "pos": "PRON",
+   "form": "kark",
+   "ipa": "kaɾk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_53b00a8745": {
+   "id": "w_53b00a8745",
+   "gloss": "we",
+   "pos": "PRON",
+   "form": "tad",
+   "ipa": "tad",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_92d425e730": {
+   "id": "w_92d425e730",
+   "gloss": "(plural)",
+   "pos": "N",
+   "form": "nola",
+   "ipa": "ˈno.la",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3a08a4c0f6": {
+   "id": "w_3a08a4c0f6",
+   "gloss": "you (plural)",
+   "pos": "PRON",
+   "form": "karknola",
+   "ipa": "ˈkaɾk.no.la",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_f6a69ca9fa",
+     "w_92d425e730"
+    ],
+    "part_glosses": [
+     "you",
+     "(plural)"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "compound of gloss words"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1c8098db7c": {
+   "id": "w_1c8098db7c",
+   "gloss": "they",
+   "pos": "PRON",
+   "form": "ak",
+   "ipa": "ak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ea0efa93d5": {
+   "id": "w_ea0efa93d5",
+   "gloss": "he/she/it",
+   "pos": "PRON",
+   "form": "khenk",
+   "ipa": "xenk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2b6e5a4d6a": {
+   "id": "w_2b6e5a4d6a",
+   "gloss": "and",
+   "pos": "CONJ",
+   "form": "kukh",
+   "ipa": "kux",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2ff1885ae0": {
+   "id": "w_2ff1885ae0",
+   "gloss": "or",
+   "pos": "CONJ",
+   "form": "im",
+   "ipa": "im",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e3e59e60c0": {
+   "id": "w_e3e59e60c0",
+   "gloss": "but",
+   "pos": "CONJ",
+   "form": "nob",
+   "ipa": "nob",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7ba202fbae": {
+   "id": "w_7ba202fbae",
+   "gloss": "so",
+   "pos": "CONJ",
+   "form": "zunk",
+   "ipa": "zunk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8abb323c5f": {
+   "id": "w_8abb323c5f",
+   "gloss": "because",
+   "pos": "CONJ",
+   "form": "ghar",
+   "ipa": "ɣaɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f2feb746a6": {
+   "id": "w_f2feb746a6",
+   "gloss": "if",
+   "pos": "CONJ",
+   "form": "kar",
+   "ipa": "kaɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_d1954622cf": {
+   "id": "w_d1954622cf",
+   "gloss": "when",
+   "pos": "CONJ",
+   "form": "nat",
+   "ipa": "nat",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_daf96b86e4": {
+   "id": "w_daf96b86e4",
+   "gloss": "while",
+   "pos": "CONJ",
+   "form": "ghom",
+   "ipa": "ɣom",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1105436be2": {
+   "id": "w_1105436be2",
+   "gloss": "then",
+   "pos": "CONJ",
+   "form": "ka",
+   "ipa": "ka",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_175f89cab4": {
+   "id": "w_175f89cab4",
+   "gloss": "until",
+   "pos": "CONJ",
+   "form": "morg",
+   "ipa": "moɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f7855a28c5": {
+   "id": "w_f7855a28c5",
+   "gloss": "although",
+   "pos": "CONJ",
+   "form": "sen",
+   "ipa": "sen",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8e9ff0f617": {
+   "id": "w_8e9ff0f617",
+   "gloss": "that",
+   "pos": "CONJ",
+   "form": "gank",
+   "ipa": "ɡank",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_aa9a9af5fe": {
+   "id": "w_aa9a9af5fe",
+   "gloss": "before",
+   "pos": "CONJ",
+   "form": "or",
+   "ipa": "oɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bdd9b3e543": {
+   "id": "w_bdd9b3e543",
+   "gloss": "after",
+   "pos": "CONJ",
+   "form": "tas",
+   "ipa": "tas",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c3676713fa": {
+   "id": "w_c3676713fa",
+   "gloss": "since",
+   "pos": "CONJ",
+   "form": "bek",
+   "ipa": "bek",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1181b53dff": {
+   "id": "w_1181b53dff",
+   "gloss": "unless",
+   "pos": "CONJ",
+   "form": "su",
+   "ipa": "su",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1ab48808b1": {
+   "id": "w_1ab48808b1",
+   "gloss": "who",
+   "pos": "Q",
+   "form": "luz",
+   "ipa": "luz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ba0f6adca8": {
+   "id": "w_ba0f6adca8",
+   "gloss": "what",
+   "pos": "Q",
+   "form": "tid",
+   "ipa": "tid",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ce161d7c5b": {
+   "id": "w_ce161d7c5b",
+   "gloss": "where",
+   "pos": "Q",
+   "form": "khun",
+   "ipa": "xun",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3bd1d68efd": {
+   "id": "w_3bd1d68efd",
+   "gloss": "when",
+   "pos": "Q",
+   "form": "bab",
+   "ipa": "bab",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_9fd86f3406": {
+   "id": "w_9fd86f3406",
+   "gloss": "why",
+   "pos": "Q",
+   "form": "tir",
+   "ipa": "tiɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3c01d2eb77": {
+   "id": "w_3c01d2eb77",
+   "gloss": "how",
+   "pos": "Q",
+   "form": "nad",
+   "ipa": "nad",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ad3f0a08f5": {
+   "id": "w_ad3f0a08f5",
+   "gloss": "which",
+   "pos": "Q",
+   "form": "zam",
+   "ipa": "zam",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0b0ff0d053": {
+   "id": "w_0b0ff0d053",
+   "gloss": "whose",
+   "pos": "Q",
+   "form": "bak",
+   "ipa": "bak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0c9d376732": {
+   "id": "w_0c9d376732",
+   "gloss": "can",
+   "pos": "MOD",
+   "form": "mikh",
+   "ipa": "mix",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_74cd24ab93": {
+   "id": "w_74cd24ab93",
+   "gloss": "may",
+   "pos": "MOD",
+   "form": "keb",
+   "ipa": "keb",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6f676a5f0a": {
+   "id": "w_6f676a5f0a",
+   "gloss": "must",
+   "pos": "MOD",
+   "form": "dad",
+   "ipa": "dad",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1faf220582": {
+   "id": "w_1faf220582",
+   "gloss": "should",
+   "pos": "MOD",
+   "form": "ru",
+   "ipa": "ɾu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c438fd4b2c": {
+   "id": "w_c438fd4b2c",
+   "gloss": "q",
+   "pos": "PART",
+   "form": "rag",
+   "ipa": "ɾaɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c33895da19": {
+   "id": "w_c33895da19",
+   "gloss": "not",
+   "pos": "PART",
+   "form": "lukh",
+   "ipa": "lux",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_526f019eff": {
+   "id": "w_526f019eff",
+   "gloss": "be",
+   "pos": "V",
+   "form": "nam",
+   "ipa": "nam",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ad3131608c": {
+   "id": "w_ad3131608c",
+   "gloss": "exist",
+   "pos": "V",
+   "form": "roghnup",
+   "ipa": "ˈɾoɣ.nup",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3eadce4b6b": {
+   "id": "w_3eadce4b6b",
+   "gloss": "this",
+   "pos": "DET",
+   "form": "bosh",
+   "ipa": "boʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f50ee7b095": {
+   "id": "w_f50ee7b095",
+   "gloss": "that",
+   "pos": "DET",
+   "form": "mag",
+   "ipa": "maɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_9ea15e3997": {
+   "id": "w_9ea15e3997",
+   "gloss": "here",
+   "pos": "ADV",
+   "form": "gatzad",
+   "ipa": "ˈɡat.zad",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_19c883b0ca": {
+   "id": "w_19c883b0ca",
+   "gloss": "there",
+   "pos": "ADV",
+   "form": "kupbar",
+   "ipa": "ˈkup.baɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5171a9c354": {
+   "id": "w_5171a9c354",
+   "gloss": "all",
+   "pos": "DET",
+   "form": "tonk",
+   "ipa": "tonk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7a1381da41": {
+   "id": "w_7a1381da41",
+   "gloss": "many",
+   "pos": "DET",
+   "form": "rak",
+   "ipa": "ɾak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1f261cfc1b": {
+   "id": "w_1f261cfc1b",
+   "gloss": "some",
+   "pos": "DET",
+   "form": "sag",
+   "ipa": "saɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_11853ec9c9": {
+   "id": "w_11853ec9c9",
+   "gloss": "few",
+   "pos": "DET",
+   "form": "pa",
+   "ipa": "pa",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_a3210ee548": {
+   "id": "w_a3210ee548",
+   "gloss": "other",
+   "pos": "ADJ",
+   "form": "kut",
+   "ipa": "kut",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_61874c0809": {
+   "id": "w_61874c0809",
+   "gloss": "one",
+   "pos": "NUM",
+   "form": "khukh",
+   "ipa": "xux",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8112051f90": {
+   "id": "w_8112051f90",
+   "gloss": "two",
+   "pos": "NUM",
+   "form": "nuskhak",
+   "ipa": "ˈnus.xak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_b5ecfdb65d": {
+   "id": "w_b5ecfdb65d",
+   "gloss": "three",
+   "pos": "NUM",
+   "form": "gha'",
+   "ipa": "ɣaʔ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bb6e09953b": {
+   "id": "w_bb6e09953b",
+   "gloss": "four",
+   "pos": "NUM",
+   "form": "'ark",
+   "ipa": "ʔaɾk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_34c485d5a5": {
+   "id": "w_34c485d5a5",
+   "gloss": "five",
+   "pos": "NUM",
+   "form": "mank",
+   "ipa": "mank",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_dae33d7833": {
+   "id": "w_dae33d7833",
+   "gloss": "big",
+   "pos": "ADJ",
+   "form": "ro",
+   "ipa": "ɾo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5692e37de5": {
+   "id": "w_5692e37de5",
+   "gloss": "long",
+   "pos": "ADJ",
+   "form": "tosmag",
+   "ipa": "ˈtos.maɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_abe965ffe0": {
+   "id": "w_abe965ffe0",
+   "gloss": "wide",
+   "pos": "ADJ",
+   "form": "gog",
+   "ipa": "ɡoɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f131b5cd6f": {
+   "id": "w_f131b5cd6f",
+   "gloss": "thick",
+   "pos": "ADJ",
+   "form": "sigrosh",
+   "ipa": "ˈsi.ɡɾoʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0a2f70397b": {
+   "id": "w_0a2f70397b",
+   "gloss": "heavy",
+   "pos": "ADJ",
+   "form": "soktgarg",
+   "ipa": "ˈsokt.ɡaɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bac7181563": {
+   "id": "w_bac7181563",
+   "gloss": "small",
+   "pos": "ADJ",
+   "form": "rumukh",
+   "ipa": "ˈɾu.mux",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bb57d2025b": {
+   "id": "w_bb57d2025b",
+   "gloss": "short",
+   "pos": "ADJ",
+   "form": "bo",
+   "ipa": "bo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_16856842d1": {
+   "id": "w_16856842d1",
+   "gloss": "narrow",
+   "pos": "ADJ",
+   "form": "ub",
+   "ipa": "ub",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8207d56c7b": {
+   "id": "w_8207d56c7b",
+   "gloss": "thin",
+   "pos": "ADJ",
+   "form": "kas",
+   "ipa": "kas",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_793cdaa46e": {
+   "id": "w_793cdaa46e",
+   "gloss": "woman",
+   "pos": "N",
+   "form": "shadghak",
+   "ipa": "ˈʃad.ɣak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bc7a06f8d1": {
+   "id": "w_bc7a06f8d1",
+   "gloss": "man",
+   "pos": "N",
+   "form": "sozgmo",
+   "ipa": "ˈsozɡ.mo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_dee5946e85": {
+   "id": "w_dee5946e85",
+   "gloss": "person",
+   "pos": "N",
+   "form": "ta",
+   "ipa": "ta",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_435be9bf9c": {
+   "id": "w_435be9bf9c",
+   "gloss": "child",
+   "pos": "N",
+   "form": "kankshot",
+   "ipa": "ˈkank.ʃot",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_46eae6d583": {
+   "id": "w_46eae6d583",
+   "gloss": "wife",
+   "pos": "N",
+   "form": "bar",
+   "ipa": "baɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_a3d14b24c2": {
+   "id": "w_a3d14b24c2",
+   "gloss": "husband",
+   "pos": "N",
+   "form": "ghukan",
+   "ipa": "ˈɣu.kan",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4be5fec510": {
+   "id": "w_4be5fec510",
+   "gloss": "mother",
+   "pos": "N",
+   "form": "bor",
+   "ipa": "boɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2d34e6dba3": {
+   "id": "w_2d34e6dba3",
+   "gloss": "father",
+   "pos": "N",
+   "form": "gagdak",
+   "ipa": "ˈɡaɡ.dak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f3adc711e8": {
+   "id": "w_f3adc711e8",
+   "gloss": "animal",
+   "pos": "N",
+   "form": "karsenk",
+   "ipa": "ˈkaɾ.senk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_cc41bb6d4d": {
+   "id": "w_cc41bb6d4d",
+   "gloss": "fish",
+   "pos": "N",
+   "form": "tob",
+   "ipa": "tob",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e70dda414b": {
+   "id": "w_e70dda414b",
+   "gloss": "bird",
+   "pos": "N",
+   "form": "'ink",
+   "ipa": "ʔink",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6456c8ee34": {
+   "id": "w_6456c8ee34",
+   "gloss": "dog",
+   "pos": "N",
+   "form": "ki",
+   "ipa": "ki",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_18a22cd44b": {
+   "id": "w_18a22cd44b",
+   "gloss": "snake",
+   "pos": "N",
+   "form": "koghmuz",
+   "ipa": "ˈkoɣ.muz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e9b4df7b2e": {
+   "id": "w_e9b4df7b2e",
+   "gloss": "worm",
+   "pos": "N",
+   "form": "gurkto'",
+   "ipa": "ˈɡuɾk.toʔ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f4391d9c00": {
+   "id": "w_f4391d9c00",
+   "gloss": "tree",
+   "pos": "N",
+   "form": "rorso",
+   "ipa": "ˈɾoɾ.so",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_b6400ba74c": {
+   "id": "w_b6400ba74c",
+   "gloss": "forest",
+   "pos": "N",
+   "form": "rorsogan",
+   "ipa": "ˈɾoɾ.so.ɡan",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_f4391d9c00"
+    ],
+    "part_glosses": [
+     "tree"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "COLL"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ce88225dd2": {
+   "id": "w_ce88225dd2",
+   "gloss": "stick",
+   "pos": "N",
+   "form": "go",
+   "ipa": "ɡo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_766dad7faf": {
+   "id": "w_766dad7faf",
+   "gloss": "fruit",
+   "pos": "N",
+   "form": "ot",
+   "ipa": "ot",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c7bd514af5": {
+   "id": "w_c7bd514af5",
+   "gloss": "seed",
+   "pos": "N",
+   "form": "kidshob",
+   "ipa": "ˈkid.ʃob",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ce41e1c519": {
+   "id": "w_ce41e1c519",
+   "gloss": "leaf",
+   "pos": "N",
+   "form": "bozragh",
+   "ipa": "ˈboz.ɾaɣ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4a4370620e": {
+   "id": "w_4a4370620e",
+   "gloss": "root",
+   "pos": "N",
+   "form": "gurd",
+   "ipa": "ɡuɾd",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c5cf236bc5": {
+   "id": "w_c5cf236bc5",
+   "gloss": "bark",
+   "pos": "N",
+   "form": "tak",
+   "ipa": "tak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_9d1040fcd3": {
+   "id": "w_9d1040fcd3",
+   "gloss": "flower",
+   "pos": "N",
+   "form": "rabnab",
+   "ipa": "ˈɾab.nab",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3042c93c83": {
+   "id": "w_3042c93c83",
+   "gloss": "grass",
+   "pos": "N",
+   "form": "zig",
+   "ipa": "ziɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0a0ce09b12": {
+   "id": "w_0a0ce09b12",
+   "gloss": "rope",
+   "pos": "N",
+   "form": "ta'gal",
+   "ipa": "ˈtaʔ.ɡal",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4136693ada": {
+   "id": "w_4136693ada",
+   "gloss": "skin",
+   "pos": "N",
+   "form": "tomuk",
+   "ipa": "ˈto.muk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7e9c6693b1": {
+   "id": "w_7e9c6693b1",
+   "gloss": "meat",
+   "pos": "N",
+   "form": "gankakt",
+   "ipa": "ˈɡan.kakt",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0474a1826c": {
+   "id": "w_0474a1826c",
+   "gloss": "blood",
+   "pos": "N",
+   "form": "gosmur",
+   "ipa": "ˈɡos.muɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2205a1188e": {
+   "id": "w_2205a1188e",
+   "gloss": "bone",
+   "pos": "N",
+   "form": "khorgsob",
+   "ipa": "ˈxoɾɡ.sob",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f0b5654d23": {
+   "id": "w_f0b5654d23",
+   "gloss": "fat",
+   "pos": "N",
+   "form": "gomgan",
+   "ipa": "ˈɡom.ɡan",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2a211085ac": {
+   "id": "w_2a211085ac",
+   "gloss": "egg",
+   "pos": "N",
+   "form": "'okt",
+   "ipa": "ʔokt",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6c6281d616": {
+   "id": "w_6c6281d616",
+   "gloss": "horn",
+   "pos": "N",
+   "form": "nu",
+   "ipa": "nu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4de845e481": {
+   "id": "w_4de845e481",
+   "gloss": "tail",
+   "pos": "N",
+   "form": "zirk",
+   "ipa": "ziɾk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6193e5654b": {
+   "id": "w_6193e5654b",
+   "gloss": "feather",
+   "pos": "N",
+   "form": "ga",
+   "ipa": "ɡa",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7cc4a0dbc0": {
+   "id": "w_7cc4a0dbc0",
+   "gloss": "hair",
+   "pos": "N",
+   "form": "sunle",
+   "ipa": "ˈsun.le",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e89142a6c4": {
+   "id": "w_e89142a6c4",
+   "gloss": "head",
+   "pos": "N",
+   "form": "tazg",
+   "ipa": "tazɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bddeb77a05": {
+   "id": "w_bddeb77a05",
+   "gloss": "ear",
+   "pos": "N",
+   "form": "kug",
+   "ipa": "kuɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_74d728f361": {
+   "id": "w_74d728f361",
+   "gloss": "eye",
+   "pos": "N",
+   "form": "dar",
+   "ipa": "daɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_052500c532": {
+   "id": "w_052500c532",
+   "gloss": "nose",
+   "pos": "N",
+   "form": "dakh",
+   "ipa": "dax",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_000840b14a": {
+   "id": "w_000840b14a",
+   "gloss": "mouth",
+   "pos": "N",
+   "form": "dososh",
+   "ipa": "ˈdo.soʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c8df475500": {
+   "id": "w_c8df475500",
+   "gloss": "tooth",
+   "pos": "N",
+   "form": "bugkozg",
+   "ipa": "ˈbuɡ.kozɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_cba4cc30ed": {
+   "id": "w_cba4cc30ed",
+   "gloss": "tongue",
+   "pos": "N",
+   "form": "bub",
+   "ipa": "bub",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_fccabeaaf8": {
+   "id": "w_fccabeaaf8",
+   "gloss": "nail",
+   "pos": "N",
+   "form": "gukhrur",
+   "ipa": "ˈɡux.ɾuɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_9bfea8a124": {
+   "id": "w_9bfea8a124",
+   "gloss": "foot",
+   "pos": "N",
+   "form": "arbezg",
+   "ipa": "ˈaɾ.bezɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_489a195143": {
+   "id": "w_489a195143",
+   "gloss": "leg",
+   "pos": "N",
+   "form": "rurkhad",
+   "ipa": "ˈɾuɾ.xad",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6d253b55ef": {
+   "id": "w_6d253b55ef",
+   "gloss": "knee",
+   "pos": "N",
+   "form": "rurd",
+   "ipa": "ɾuɾd",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6991c2dff4": {
+   "id": "w_6991c2dff4",
+   "gloss": "hand",
+   "pos": "N",
+   "form": "ku'dun",
+   "ipa": "ˈkuʔ.dun",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5a1161660d": {
+   "id": "w_5a1161660d",
+   "gloss": "wing",
+   "pos": "N",
+   "form": "kan",
+   "ipa": "kan",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_57b84af308": {
+   "id": "w_57b84af308",
+   "gloss": "belly",
+   "pos": "N",
+   "form": "doshkid",
+   "ipa": "ˈdoʃ.kid",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_341e7b113f": {
+   "id": "w_341e7b113f",
+   "gloss": "guts",
+   "pos": "N",
+   "form": "shib",
+   "ipa": "ʃib",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_05c579781e": {
+   "id": "w_05c579781e",
+   "gloss": "neck",
+   "pos": "N",
+   "form": "nabkurd",
+   "ipa": "ˈnab.kuɾd",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f3244ec197": {
+   "id": "w_f3244ec197",
+   "gloss": "back",
+   "pos": "N",
+   "form": "ghakghud",
+   "ipa": "ˈɣak.ɣud",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_47ff0187e8": {
+   "id": "w_47ff0187e8",
+   "gloss": "breast",
+   "pos": "N",
+   "form": "rark",
+   "ipa": "ɾaɾk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_02649bd7ca": {
+   "id": "w_02649bd7ca",
+   "gloss": "heart",
+   "pos": "N",
+   "form": "muz",
+   "ipa": "muz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_d785a7d952": {
+   "id": "w_d785a7d952",
+   "gloss": "live",
+   "pos": "V",
+   "form": "pirg",
+   "ipa": "piɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_30495f6609": {
+   "id": "w_30495f6609",
+   "gloss": "liver",
+   "pos": "N",
+   "form": "pirgom",
+   "ipa": "ˈpiɾ.ɡom",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_d785a7d952"
+    ],
+    "part_glosses": [
+     "live"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "AGENT"
+    ],
+    "how": "English -er -> AGENT"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8ee9e1e582": {
+   "id": "w_8ee9e1e582",
+   "gloss": "drink",
+   "pos": "V",
+   "form": "takh",
+   "ipa": "tax",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5bbfe23e72": {
+   "id": "w_5bbfe23e72",
+   "gloss": "eat",
+   "pos": "V",
+   "form": "khen",
+   "ipa": "xen",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5ece115676": {
+   "id": "w_5ece115676",
+   "gloss": "bite",
+   "pos": "V",
+   "form": "malba",
+   "ipa": "ˈmal.ba",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e58625f72d": {
+   "id": "w_e58625f72d",
+   "gloss": "suck",
+   "pos": "V",
+   "form": "sab",
+   "ipa": "sab",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7968a3f3e2": {
+   "id": "w_7968a3f3e2",
+   "gloss": "spit",
+   "pos": "V",
+   "form": "gunk",
+   "ipa": "ɡunk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bc866b663c": {
+   "id": "w_bc866b663c",
+   "gloss": "vomit",
+   "pos": "V",
+   "form": "ruk",
+   "ipa": "ɾuk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_02583e5dd6": {
+   "id": "w_02583e5dd6",
+   "gloss": "blow",
+   "pos": "V",
+   "form": "khat",
+   "ipa": "xat",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_49fbab155b": {
+   "id": "w_49fbab155b",
+   "gloss": "breathe",
+   "pos": "V",
+   "form": "sarbugh",
+   "ipa": "ˈsaɾ.buɣ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e09fd265c2": {
+   "id": "w_e09fd265c2",
+   "gloss": "laugh",
+   "pos": "V",
+   "form": "shutzid",
+   "ipa": "ˈʃut.zid",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0499074d42": {
+   "id": "w_0499074d42",
+   "gloss": "see",
+   "pos": "V",
+   "form": "ghokh",
+   "ipa": "ɣox",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e4d089a195": {
+   "id": "w_e4d089a195",
+   "gloss": "hear",
+   "pos": "V",
+   "form": "kun",
+   "ipa": "kun",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_18e63e5fe4": {
+   "id": "w_18e63e5fe4",
+   "gloss": "know",
+   "pos": "V",
+   "form": "un",
+   "ipa": "un",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_df05e162ff": {
+   "id": "w_df05e162ff",
+   "gloss": "think",
+   "pos": "V",
+   "form": "momnak",
+   "ipa": "ˈmom.nak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c53e353d3e": {
+   "id": "w_c53e353d3e",
+   "gloss": "smell",
+   "pos": "V",
+   "form": "zodghurk",
+   "ipa": "ˈzod.ɣuɾk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7baf4bda7c": {
+   "id": "w_7baf4bda7c",
+   "gloss": "fear",
+   "pos": "V",
+   "form": "targuk",
+   "ipa": "ˈtaɾ.ɡuk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1fc61d3eb5": {
+   "id": "w_1fc61d3eb5",
+   "gloss": "sleep",
+   "pos": "V",
+   "form": "takt",
+   "ipa": "takt",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6d2d996bd3": {
+   "id": "w_6d2d996bd3",
+   "gloss": "die",
+   "pos": "V",
+   "form": "mo",
+   "ipa": "mo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7cfeb0cca9": {
+   "id": "w_7cfeb0cca9",
+   "gloss": "kill",
+   "pos": "V",
+   "form": "no",
+   "ipa": "no",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5d07941982": {
+   "id": "w_5d07941982",
+   "gloss": "fight",
+   "pos": "V",
+   "form": "dut",
+   "ipa": "dut",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_040e1abd23": {
+   "id": "w_040e1abd23",
+   "gloss": "hunt",
+   "pos": "V",
+   "form": "ghumugh",
+   "ipa": "ˈɣu.muɣ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ef514a247f": {
+   "id": "w_ef514a247f",
+   "gloss": "hit",
+   "pos": "V",
+   "form": "mun",
+   "ipa": "mun",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_eee83e0767": {
+   "id": "w_eee83e0767",
+   "gloss": "cut",
+   "pos": "V",
+   "form": "park",
+   "ipa": "paɾk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e17cb0668a": {
+   "id": "w_e17cb0668a",
+   "gloss": "split",
+   "pos": "V",
+   "form": "kadmab",
+   "ipa": "ˈkad.mab",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_fbc4cadfe3": {
+   "id": "w_fbc4cadfe3",
+   "gloss": "stab",
+   "pos": "V",
+   "form": "khunbut",
+   "ipa": "ˈxun.but",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_14bcd5bed6": {
+   "id": "w_14bcd5bed6",
+   "gloss": "scratch",
+   "pos": "V",
+   "form": "gagh",
+   "ipa": "ɡaɣ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4b5f2937aa": {
+   "id": "w_4b5f2937aa",
+   "gloss": "dig",
+   "pos": "V",
+   "form": "kot",
+   "ipa": "kot",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5d88017399": {
+   "id": "w_5d88017399",
+   "gloss": "swim",
+   "pos": "V",
+   "form": "kis",
+   "ipa": "kis",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4945222a36": {
+   "id": "w_4945222a36",
+   "gloss": "fly",
+   "pos": "V",
+   "form": "gaz",
+   "ipa": "ɡaz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c947f0997d": {
+   "id": "w_c947f0997d",
+   "gloss": "walk",
+   "pos": "V",
+   "form": "barho",
+   "ipa": "ˈbaɾ.ho",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4b2a32ee0d": {
+   "id": "w_4b2a32ee0d",
+   "gloss": "come",
+   "pos": "V",
+   "form": "rasug",
+   "ipa": "ˈɾa.suɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3770dc5306": {
+   "id": "w_3770dc5306",
+   "gloss": "lie",
+   "pos": "V",
+   "form": "du",
+   "ipa": "du",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_22d2a903d2": {
+   "id": "w_22d2a903d2",
+   "gloss": "sit",
+   "pos": "V",
+   "form": "rut",
+   "ipa": "ɾut",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_70c3e8c331": {
+   "id": "w_70c3e8c331",
+   "gloss": "stand",
+   "pos": "V",
+   "form": "dogkhok",
+   "ipa": "ˈdoɡ.xok",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_d20fb5abd3": {
+   "id": "w_d20fb5abd3",
+   "gloss": "turn",
+   "pos": "V",
+   "form": "kotzu",
+   "ipa": "ˈkot.zu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_b035c3f041": {
+   "id": "w_b035c3f041",
+   "gloss": "fall",
+   "pos": "V",
+   "form": "ditdan",
+   "ipa": "ˈdit.dan",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_45172c4ecb": {
+   "id": "w_45172c4ecb",
+   "gloss": "give",
+   "pos": "V",
+   "form": "dum",
+   "ipa": "dum",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_109795c8af": {
+   "id": "w_109795c8af",
+   "gloss": "hold",
+   "pos": "V",
+   "form": "kagdak",
+   "ipa": "ˈkaɡ.dak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1a83b94206": {
+   "id": "w_1a83b94206",
+   "gloss": "squeeze",
+   "pos": "V",
+   "form": "shurz",
+   "ipa": "ʃuɾz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_86a84b6bc3": {
+   "id": "w_86a84b6bc3",
+   "gloss": "rub",
+   "pos": "V",
+   "form": "rashgu",
+   "ipa": "ˈɾaʃ.ɡu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_b479a115a5": {
+   "id": "w_b479a115a5",
+   "gloss": "wash",
+   "pos": "V",
+   "form": "meztuk",
+   "ipa": "ˈmez.tuk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_659f407eab": {
+   "id": "w_659f407eab",
+   "gloss": "pull",
+   "pos": "V",
+   "form": "tul",
+   "ipa": "tul",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_b52f9c35a7": {
+   "id": "w_b52f9c35a7",
+   "gloss": "push",
+   "pos": "V",
+   "form": "bu",
+   "ipa": "bu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2edf762029": {
+   "id": "w_2edf762029",
+   "gloss": "throw",
+   "pos": "V",
+   "form": "horg",
+   "ipa": "hoɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_aa5a17ddef": {
+   "id": "w_aa5a17ddef",
+   "gloss": "tie",
+   "pos": "V",
+   "form": "'an",
+   "ipa": "ʔan",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_42c77e589a": {
+   "id": "w_42c77e589a",
+   "gloss": "sew",
+   "pos": "V",
+   "form": "tor",
+   "ipa": "toɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2854fe6818": {
+   "id": "w_2854fe6818",
+   "gloss": "count",
+   "pos": "V",
+   "form": "ghaz",
+   "ipa": "ɣaz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ee6e63999c": {
+   "id": "w_ee6e63999c",
+   "gloss": "say",
+   "pos": "V",
+   "form": "zalur",
+   "ipa": "ˈza.luɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_054ca10fba": {
+   "id": "w_054ca10fba",
+   "gloss": "sing",
+   "pos": "V",
+   "form": "dug",
+   "ipa": "duɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_050d046dc5": {
+   "id": "w_050d046dc5",
+   "gloss": "play",
+   "pos": "V",
+   "form": "tanghon",
+   "ipa": "ˈtan.ɣon",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f038981668": {
+   "id": "w_f038981668",
+   "gloss": "float",
+   "pos": "V",
+   "form": "gupnor",
+   "ipa": "ˈɡup.noɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4de01ddae7": {
+   "id": "w_4de01ddae7",
+   "gloss": "flow",
+   "pos": "V",
+   "form": "batdu",
+   "ipa": "ˈbat.du",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2f9a76ef31": {
+   "id": "w_2f9a76ef31",
+   "gloss": "freeze",
+   "pos": "V",
+   "form": "tozgur",
+   "ipa": "ˈtoz.ɡuɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0824fd1098": {
+   "id": "w_0824fd1098",
+   "gloss": "swell",
+   "pos": "V",
+   "form": "ghun",
+   "ipa": "ɣun",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0d49e00da9": {
+   "id": "w_0d49e00da9",
+   "gloss": "sun",
+   "pos": "N",
+   "form": "gakhghuk",
+   "ipa": "ˈɡax.ɣuk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8dcf55883d": {
+   "id": "w_8dcf55883d",
+   "gloss": "moon",
+   "pos": "N",
+   "form": "ghu'gunk",
+   "ipa": "ˈɣuʔ.ɡunk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5442ce0a44": {
+   "id": "w_5442ce0a44",
+   "gloss": "star",
+   "pos": "N",
+   "form": "saz",
+   "ipa": "saz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2a1a0bda18": {
+   "id": "w_2a1a0bda18",
+   "gloss": "water",
+   "pos": "N",
+   "form": "ghash",
+   "ipa": "ɣaʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0f6cfa72d8": {
+   "id": "w_0f6cfa72d8",
+   "gloss": "rain",
+   "pos": "N",
+   "form": "gughsan",
+   "ipa": "ˈɡuɣ.san",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_b5f5e36405": {
+   "id": "w_b5f5e36405",
+   "gloss": "road",
+   "pos": "N",
+   "form": "roshtuk",
+   "ipa": "ˈɾoʃ.tuk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0abd145e26": {
+   "id": "w_0abd145e26",
+   "gloss": "river",
+   "pos": "N",
+   "form": "ghashroshtuk",
+   "ipa": "ˈɣaʃ.ɾoʃ.tuk",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_2a1a0bda18",
+     "w_b5f5e36405"
+    ],
+    "part_glosses": [
+     "water",
+     "road"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_211392c9ef": {
+   "id": "w_211392c9ef",
+   "gloss": "lake",
+   "pos": "N",
+   "form": "nag",
+   "ipa": "naɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_50d60c28bf": {
+   "id": "w_50d60c28bf",
+   "gloss": "sea",
+   "pos": "N",
+   "form": "gazg",
+   "ipa": "ɡazɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_59c9a51717": {
+   "id": "w_59c9a51717",
+   "gloss": "salt",
+   "pos": "N",
+   "form": "soghi",
+   "ipa": "ˈso.ɣi",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_21ace0c503": {
+   "id": "w_21ace0c503",
+   "gloss": "stone",
+   "pos": "N",
+   "form": "khab",
+   "ipa": "xab",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_d5a664253f": {
+   "id": "w_d5a664253f",
+   "gloss": "sand",
+   "pos": "N",
+   "form": "ghem",
+   "ipa": "ɣem",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f75dd43461": {
+   "id": "w_f75dd43461",
+   "gloss": "dust",
+   "pos": "N",
+   "form": "zakgug",
+   "ipa": "ˈzak.ɡuɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6d1ae2f559": {
+   "id": "w_6d1ae2f559",
+   "gloss": "earth",
+   "pos": "N",
+   "form": "girg",
+   "ipa": "ɡiɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4d9fd69bc5": {
+   "id": "w_4d9fd69bc5",
+   "gloss": "cloud",
+   "pos": "N",
+   "form": "gakpab",
+   "ipa": "ˈɡak.pab",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_cecba4283f": {
+   "id": "w_cecba4283f",
+   "gloss": "fog",
+   "pos": "N",
+   "form": "kek",
+   "ipa": "kek",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ab0a99fcaf": {
+   "id": "w_ab0a99fcaf",
+   "gloss": "sky",
+   "pos": "N",
+   "form": "kushrot",
+   "ipa": "ˈkuʃ.ɾot",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2bc0718b69": {
+   "id": "w_2bc0718b69",
+   "gloss": "wind",
+   "pos": "N",
+   "form": "gisra",
+   "ipa": "ˈɡis.ɾa",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7019ba9219": {
+   "id": "w_7019ba9219",
+   "gloss": "snow",
+   "pos": "N",
+   "form": "za",
+   "ipa": "za",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_761c53dfb0": {
+   "id": "w_761c53dfb0",
+   "gloss": "ice",
+   "pos": "N",
+   "form": "rat",
+   "ipa": "ɾat",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_81f257a703": {
+   "id": "w_81f257a703",
+   "gloss": "smoke",
+   "pos": "N",
+   "form": "pog",
+   "ipa": "poɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ee5ee98f77": {
+   "id": "w_ee5ee98f77",
+   "gloss": "fire",
+   "pos": "N",
+   "form": "gan",
+   "ipa": "ɡan",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6bc2653f0d": {
+   "id": "w_6bc2653f0d",
+   "gloss": "ash",
+   "pos": "N",
+   "form": "li",
+   "ipa": "li",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_9d0900b844": {
+   "id": "w_9d0900b844",
+   "gloss": "burn",
+   "pos": "V",
+   "form": "utgo",
+   "ipa": "ˈut.ɡo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1de553ca7e": {
+   "id": "w_1de553ca7e",
+   "gloss": "mountain",
+   "pos": "N",
+   "form": "zudod",
+   "ipa": "ˈzu.dod",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_83e52226ff": {
+   "id": "w_83e52226ff",
+   "gloss": "red",
+   "pos": "ADJ",
+   "form": "lonban",
+   "ipa": "ˈlon.ban",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_cc66b8ad94": {
+   "id": "w_cc66b8ad94",
+   "gloss": "green",
+   "pos": "ADJ",
+   "form": "rur",
+   "ipa": "ɾuɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_fd75dd12f0": {
+   "id": "w_fd75dd12f0",
+   "gloss": "yellow",
+   "pos": "ADJ",
+   "form": "kha",
+   "ipa": "xa",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f58c783cad": {
+   "id": "w_f58c783cad",
+   "gloss": "white",
+   "pos": "ADJ",
+   "form": "lus",
+   "ipa": "lus",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_53b1159dfb": {
+   "id": "w_53b1159dfb",
+   "gloss": "black",
+   "pos": "ADJ",
+   "form": "bodkhar",
+   "ipa": "ˈbod.xaɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2422df6880": {
+   "id": "w_2422df6880",
+   "gloss": "night",
+   "pos": "N",
+   "form": "nidba",
+   "ipa": "ˈnid.ba",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4d1c9a0db2": {
+   "id": "w_4d1c9a0db2",
+   "gloss": "day",
+   "pos": "N",
+   "form": "zank",
+   "ipa": "zank",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6816683d84": {
+   "id": "w_6816683d84",
+   "gloss": "year",
+   "pos": "N",
+   "form": "kadbut",
+   "ipa": "ˈkad.but",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_373f2dc9c4": {
+   "id": "w_373f2dc9c4",
+   "gloss": "warm",
+   "pos": "ADJ",
+   "form": "raktlukh",
+   "ipa": "ˈɾakt.lux",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4384786b3b": {
+   "id": "w_4384786b3b",
+   "gloss": "cold",
+   "pos": "ADJ",
+   "form": "sharzrut",
+   "ipa": "ˈʃaɾz.ɾut",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4611375379": {
+   "id": "w_4611375379",
+   "gloss": "full",
+   "pos": "ADJ",
+   "form": "nit",
+   "ipa": "nit",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_68cbb4a3ef": {
+   "id": "w_68cbb4a3ef",
+   "gloss": "new",
+   "pos": "ADJ",
+   "form": "khaghrark",
+   "ipa": "ˈxaɣ.ɾaɾk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_422d017b9d": {
+   "id": "w_422d017b9d",
+   "gloss": "old",
+   "pos": "ADJ",
+   "form": "not",
+   "ipa": "not",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f9995babc4": {
+   "id": "w_f9995babc4",
+   "gloss": "good",
+   "pos": "ADJ",
+   "form": "rol",
+   "ipa": "ɾol",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3b783662af": {
+   "id": "w_3b783662af",
+   "gloss": "bad",
+   "pos": "ADJ",
+   "form": "lomga",
+   "ipa": "ˈlom.ɡa",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_f907c3bbc9": {
+   "id": "w_f907c3bbc9",
+   "gloss": "rotten",
+   "pos": "ADJ",
+   "form": "ku",
+   "ipa": "ku",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_66b72135b8": {
+   "id": "w_66b72135b8",
+   "gloss": "dirty",
+   "pos": "ADJ",
+   "form": "kunk",
+   "ipa": "kunk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4d4396e4ed": {
+   "id": "w_4d4396e4ed",
+   "gloss": "straight",
+   "pos": "ADJ",
+   "form": "rurbot",
+   "ipa": "ˈɾuɾ.bot",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8ea4fcc308": {
+   "id": "w_8ea4fcc308",
+   "gloss": "round",
+   "pos": "ADJ",
+   "form": "gegus",
+   "ipa": "ˈɡe.ɡus",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_22022a804a": {
+   "id": "w_22022a804a",
+   "gloss": "sharp",
+   "pos": "ADJ",
+   "form": "madar",
+   "ipa": "ˈma.daɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ac9ba02934": {
+   "id": "w_ac9ba02934",
+   "gloss": "dull",
+   "pos": "ADJ",
+   "form": "rog",
+   "ipa": "ɾoɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_737fd9131c": {
+   "id": "w_737fd9131c",
+   "gloss": "smooth",
+   "pos": "ADJ",
+   "form": "ramrok",
+   "ipa": "ˈɾam.ɾok",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_58b99f1c87": {
+   "id": "w_58b99f1c87",
+   "gloss": "wet",
+   "pos": "ADJ",
+   "form": "rozbush",
+   "ipa": "ˈɾoz.buʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2fdbf143d2": {
+   "id": "w_2fdbf143d2",
+   "gloss": "dry",
+   "pos": "ADJ",
+   "form": "dorzkos",
+   "ipa": "ˈdoɾz.kos",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_fded2fdc2c": {
+   "id": "w_fded2fdc2c",
+   "gloss": "correct",
+   "pos": "ADJ",
+   "form": "gasup",
+   "ipa": "ˈɡa.sup",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_9e4398e93b": {
+   "id": "w_9e4398e93b",
+   "gloss": "near",
+   "pos": "ADJ",
+   "form": "nank",
+   "ipa": "nank",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_a4c7620851": {
+   "id": "w_a4c7620851",
+   "gloss": "far",
+   "pos": "ADJ",
+   "form": "kagh",
+   "ipa": "kaɣ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_241754a9b8": {
+   "id": "w_241754a9b8",
+   "gloss": "right",
+   "pos": "ADJ",
+   "form": "tabdakh",
+   "ipa": "ˈtab.dax",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5615b3208a": {
+   "id": "w_5615b3208a",
+   "gloss": "left",
+   "pos": "ADJ",
+   "form": "kakhhu",
+   "ipa": "ˈkax.hu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4509b0bc03": {
+   "id": "w_4509b0bc03",
+   "gloss": "name",
+   "pos": "N",
+   "form": "shozrus",
+   "ipa": "ˈʃoz.ɾus",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3750308bf5": {
+   "id": "w_3750308bf5",
+   "gloss": "friend",
+   "pos": "N",
+   "form": "tukh",
+   "ipa": "tux",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0451a1ee7f": {
+   "id": "w_0451a1ee7f",
+   "gloss": "enemy",
+   "pos": "N",
+   "form": "tumog",
+   "ipa": "ˈtu.moɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0adce3d47d": {
+   "id": "w_0adce3d47d",
+   "gloss": "chief",
+   "pos": "N",
+   "form": "pot",
+   "ipa": "pot",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8e6ef994ea": {
+   "id": "w_8e6ef994ea",
+   "gloss": "war",
+   "pos": "N",
+   "form": "rastard",
+   "ipa": "ˈɾas.taɾd",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0340a2fc49": {
+   "id": "w_0340a2fc49",
+   "gloss": "sword",
+   "pos": "N",
+   "form": "giz",
+   "ipa": "ɡiz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bd61497c30": {
+   "id": "w_bd61497c30",
+   "gloss": "axe",
+   "pos": "N",
+   "form": "gakrarg",
+   "ipa": "ˈɡa.kɾaɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_de48b6140f": {
+   "id": "w_de48b6140f",
+   "gloss": "shield",
+   "pos": "N",
+   "form": "khasmu",
+   "ipa": "ˈxas.mu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e83ed450c1": {
+   "id": "w_e83ed450c1",
+   "gloss": "gold",
+   "pos": "N",
+   "form": "erza",
+   "ipa": "ˈeɾ.za",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_360498c3c3": {
+   "id": "w_360498c3c3",
+   "gloss": "home",
+   "pos": "N",
+   "form": "gur",
+   "ipa": "ɡuɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_eddf7d8af6": {
+   "id": "w_eddf7d8af6",
+   "gloss": "food",
+   "pos": "N",
+   "form": "khenush",
+   "ipa": "ˈxe.nuʃ",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_5bbfe23e72"
+    ],
+    "part_glosses": [
+     "eat"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "NMLZ"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bde91b31a4": {
+   "id": "w_bde91b31a4",
+   "gloss": "dawn",
+   "pos": "N",
+   "form": "gakhrasug",
+   "ipa": "ˈɡax.ɾa.suɡ",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_0d49e00da9",
+     "w_4b2a32ee0d"
+    ],
+    "part_glosses": [
+     "sun",
+     "come"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6e6b25ddc5": {
+   "id": "w_6e6b25ddc5",
+   "gloss": "game",
+   "pos": "N",
+   "form": "tukrard",
+   "ipa": "ˈtu.kɾaɾd",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e6fe688594": {
+   "id": "w_e6fe688594",
+   "gloss": "make",
+   "pos": "V",
+   "form": "todgub",
+   "ipa": "ˈtod.ɡub",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_03284e1c22": {
+   "id": "w_03284e1c22",
+   "gloss": "go",
+   "pos": "V",
+   "form": "taz",
+   "ipa": "taz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1fd47e07f0": {
+   "id": "w_1fd47e07f0",
+   "gloss": "attack",
+   "pos": "V",
+   "form": "gord",
+   "ipa": "ɡoɾd",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_a0bb5fc370": {
+   "id": "w_a0bb5fc370",
+   "gloss": "want",
+   "pos": "V",
+   "form": "kakhgurg",
+   "ipa": "ˈkax.ɡuɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_ca04745dc1": {
+   "id": "w_ca04745dc1",
+   "gloss": "have",
+   "pos": "V",
+   "form": "do",
+   "ipa": "do",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_6f69087b78": {
+   "id": "w_6f69087b78",
+   "gloss": "return",
+   "pos": "V",
+   "form": "got",
+   "ipa": "ɡot",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_3ae523af4c": {
+   "id": "w_3ae523af4c",
+   "gloss": "soon",
+   "pos": "ADV",
+   "form": "gurz",
+   "ipa": "ɡuɾz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_26dcf73854": {
+   "id": "w_26dcf73854",
+   "gloss": "strong",
+   "pos": "ADJ",
+   "form": "iz",
+   "ipa": "iz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_1abd158aa9": {
+   "id": "w_1abd158aa9",
+   "gloss": "weak",
+   "pos": "ADJ",
+   "form": "gharod",
+   "ipa": "ˈɣa.ɾod",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_d34500dafa": {
+   "id": "w_d34500dafa",
+   "gloss": "loud",
+   "pos": "ADJ",
+   "form": "ha",
+   "ipa": "ha",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_9739a84ffd": {
+   "id": "w_9739a84ffd",
+   "gloss": "honor",
+   "pos": "N",
+   "form": "kash",
+   "ipa": "kaʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_91aa9ab3b8": {
+   "id": "w_91aa9ab3b8",
+   "gloss": "iron",
+   "pos": "N",
+   "form": "daz",
+   "ipa": "daz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e9012ef4f1": {
+   "id": "w_e9012ef4f1",
+   "gloss": "metal",
+   "pos": "N",
+   "form": "gaktok",
+   "ipa": "ˈɡak.tok",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_553b4e778d": {
+   "id": "w_553b4e778d",
+   "gloss": "shape",
+   "pos": "V",
+   "form": "gadur",
+   "ipa": "ˈɡa.duɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8308bde1ed": {
+   "id": "w_8308bde1ed",
+   "gloss": "god",
+   "pos": "N",
+   "form": "razkar",
+   "ipa": "ˈɾaz.kaɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_bfb6930163": {
+   "id": "w_bfb6930163",
+   "gloss": "spirit",
+   "pos": "N",
+   "form": "goz",
+   "ipa": "ɡoz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7aff082e31": {
+   "id": "w_7aff082e31",
+   "gloss": "magic",
+   "pos": "N",
+   "form": "sat",
+   "ipa": "sat",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_048e3ea062": {
+   "id": "w_048e3ea062",
+   "gloss": "speak",
+   "pos": "V",
+   "form": "nakpek",
+   "ipa": "ˈnak.pek",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e98585b5f4": {
+   "id": "w_e98585b5f4",
+   "gloss": "hello",
+   "pos": "INTJ",
+   "form": "gas",
+   "ipa": "ɡas",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_0a497ddf12": {
+   "id": "w_0a497ddf12",
+   "gloss": "goodbye",
+   "pos": "INTJ",
+   "form": "ratu",
+   "ipa": "ˈɾa.tu",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c138a79cfb": {
+   "id": "w_c138a79cfb",
+   "gloss": "thanks",
+   "pos": "INTJ",
+   "form": "dortal",
+   "ipa": "ˈdoɾ.tal",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_e1c283741e": {
+   "id": "w_e1c283741e",
+   "gloss": "yes",
+   "pos": "INTJ",
+   "form": "rus",
+   "ipa": "ɾus",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_03f172437c": {
+   "id": "w_03f172437c",
+   "gloss": "no",
+   "pos": "INTJ",
+   "form": "nudkad",
+   "ipa": "ˈnud.kad",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_a8b583d026": {
+   "id": "w_a8b583d026",
+   "gloss": "now",
+   "pos": "ADV",
+   "form": "turg",
+   "ipa": "tuɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_5727a8d4c3": {
+   "id": "w_5727a8d4c3",
+   "gloss": "this",
+   "pos": "N",
+   "form": "kob'a",
+   "ipa": "ˈkob.ʔa",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_2d4d1a63e3": {
+   "id": "w_2d4d1a63e3",
+   "gloss": "today",
+   "pos": "ADV",
+   "form": "kob'azank",
+   "ipa": "ˈkob.ʔa.zank",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_5727a8d4c3",
+     "w_4d1c9a0db2"
+    ],
+    "part_glosses": [
+     "this",
+     "day"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4b66c2746a": {
+   "id": "w_4b66c2746a",
+   "gloss": "next",
+   "pos": "ADJ",
+   "form": "ghigmus",
+   "ipa": "ˈɣiɡ.mus",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_73a838b58b": {
+   "id": "w_73a838b58b",
+   "gloss": "tomorrow",
+   "pos": "ADV",
+   "form": "ghigmuszank",
+   "ipa": "ˈɣiɡ.mus.zank",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_4b66c2746a",
+     "w_4d1c9a0db2"
+    ],
+    "part_glosses": [
+     "next",
+     "day"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_4347c0c70e": {
+   "id": "w_4347c0c70e",
+   "gloss": "last",
+   "pos": "ADJ",
+   "form": "tun",
+   "ipa": "tun",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_150bdc0444": {
+   "id": "w_150bdc0444",
+   "gloss": "yesterday",
+   "pos": "ADV",
+   "form": "tunzank",
+   "ipa": "ˈtun.zank",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_4347c0c70e",
+     "w_4d1c9a0db2"
+    ],
+    "part_glosses": [
+     "last",
+     "day"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_873867abdd": {
+   "id": "w_873867abdd",
+   "gloss": "ten",
+   "pos": "NUM",
+   "form": "shatzad",
+   "ipa": "ˈʃat.zad",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_46b0407166": {
+   "id": "w_46b0407166",
+   "gloss": "hundred",
+   "pos": "NUM",
+   "form": "shash",
+   "ipa": "ʃaʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_7c98b8faf9": {
+   "id": "w_7c98b8faf9",
+   "gloss": "thousand",
+   "pos": "NUM",
+   "form": "shi",
+   "ipa": "ʃi",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_18ab6da3c6": {
+   "id": "w_18ab6da3c6",
+   "gloss": "six",
+   "pos": "NUM",
+   "form": "dugbo",
+   "ipa": "ˈduɡ.bo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_a973f3f3eb": {
+   "id": "w_a973f3f3eb",
+   "gloss": "seven",
+   "pos": "NUM",
+   "form": "nak",
+   "ipa": "nak",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_582ac847e5": {
+   "id": "w_582ac847e5",
+   "gloss": "eight",
+   "pos": "NUM",
+   "form": "khar",
+   "ipa": "xaɾ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_8fef4b47e4": {
+   "id": "w_8fef4b47e4",
+   "gloss": "nine",
+   "pos": "NUM",
+   "form": "ghazrarz",
+   "ipa": "ˈɣaz.ɾaɾz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "core",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "seed",
+   "source": null,
+   "speaker": null,
+   "aliases": [],
+   "rev": 0,
+   "spec_version": "1.0.0"
+  },
+  "w_c3e37bf5a2": {
+   "id": "w_c3e37bf5a2",
+   "gloss": "blacksmith",
+   "pos": "N",
+   "form": "ganmunom",
+   "ipa": "ˈɡan.mu.nom",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_ee5ee98f77",
+     "w_ef514a247f"
+    ],
+    "part_glosses": [
+     "fire",
+     "hit"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "AGENT"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "The blacksmith forged a sword for the chief.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_dd5c695340": {
+   "id": "w_dd5c695340",
+   "gloss": "for",
+   "pos": "ADP",
+   "form": "mat",
+   "ipa": "mat",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "The blacksmith forged a sword for the chief.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_a57e44607a": {
+   "id": "w_a57e44607a",
+   "gloss": "forge",
+   "pos": "V",
+   "form": "gangadur",
+   "ipa": "ˈɡan.ɡa.duɾ",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_ee5ee98f77",
+     "w_553b4e778d"
+    ],
+    "part_glosses": [
+     "fire",
+     "shape"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "revised: forging is fire-shaping; matches blacksmith = fire-hit-AGENT",
+    "note": "forging is fire-shaping; matches blacksmith = fire-hit-AGENT"
+   },
+   "register": "neutral",
+   "status": "revised",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "The blacksmith forged a sword for the chief.",
+   "speaker": "player1",
+   "aliases": [
+    "gezgkab"
+   ],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "history": [
+    {
+     "at": "2026-12-05T18:31:57Z",
+     "from": "gezgkab",
+     "to": "gangadur",
+     "reason": "forging is fire-shaping; matches blacksmith = fire-hit-AGENT"
+    }
+   ],
+   "updated_at": "2026-12-05T18:31:57Z"
+  },
+  "w_1a4c096141": {
+   "id": "w_1a4c096141",
+   "gloss": "roar",
+   "pos": "V",
+   "form": "ogh",
+   "ipa": "oɣ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "lol gg",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_81899cf115": {
+   "id": "w_81899cf115",
+   "gloss": "laugh out loud",
+   "pos": "INTJ",
+   "form": "shutzidogh",
+   "ipa": "ˈʃut.zi.doɣ",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_e09fd265c2",
+     "w_1a4c096141"
+    ],
+    "part_glosses": [
+     "laugh",
+     "roar"
+    ],
+    "how": "slang concept (full form)"
+   },
+   "register": "casual",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "lol gg",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_624ebdb563": {
+   "id": "w_624ebdb563",
+   "gloss": "lol",
+   "pos": "INTJ",
+   "form": "shutogh",
+   "ipa": "ˈʃu.toɣ",
+   "etymology": {
+    "type": "abbrev",
+    "full": "w_81899cf115",
+    "rule": "first_syllables",
+    "how": "first_syllables of 'laugh out loud'"
+   },
+   "register": "slang",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "lol gg",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_96b7800ddb": {
+   "id": "w_96b7800ddb",
+   "gloss": "fight",
+   "pos": "N",
+   "form": "dutush",
+   "ipa": "ˈdu.tuʃ",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_5d07941982"
+    ],
+    "part_glosses": [
+     "fight"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "NMLZ"
+    ],
+    "how": "NMLZ from existing V"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "lol gg",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_4be60f8142": {
+   "id": "w_4be60f8142",
+   "gloss": "good game",
+   "pos": "INTJ",
+   "form": "roldutush",
+   "ipa": "ˈɾol.du.tuʃ",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_f9995babc4",
+     "w_96b7800ddb"
+    ],
+    "part_glosses": [
+     "good",
+     "fight"
+    ],
+    "how": "slang concept (full form)"
+   },
+   "register": "casual",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "lol gg",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_c3f4b7e781": {
+   "id": "w_c3f4b7e781",
+   "gloss": "gg",
+   "pos": "INTJ",
+   "form": "roldu",
+   "ipa": "ˈɾol.du",
+   "etymology": {
+    "type": "abbrev",
+    "full": "w_4be60f8142",
+    "rule": "first_syllables",
+    "how": "first_syllables of 'good game'"
+   },
+   "register": "slang",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:55Z",
+   "created_by": "runtime",
+   "source": "lol gg",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_37d7b95a70": {
+   "id": "w_37d7b95a70",
+   "gloss": "be right back",
+   "pos": "INTJ",
+   "form": "gotgurz",
+   "ipa": "ˈɡot.ɡuɾz",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_6f69087b78",
+     "w_3ae523af4c"
+    ],
+    "part_glosses": [
+     "return",
+     "soon"
+    ],
+    "how": "slang concept (full form)"
+   },
+   "register": "casual",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "brb",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_7f6326db89": {
+   "id": "w_7f6326db89",
+   "gloss": "brb",
+   "pos": "INTJ",
+   "form": "gotgurz",
+   "ipa": "ˈɡot.ɡuɾz",
+   "etymology": {
+    "type": "abbrev",
+    "full": "w_37d7b95a70",
+    "rule": "first_syllables",
+    "how": "first_syllables of 'be right back'"
+   },
+   "register": "slang",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "brb",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_38ac469c4e": {
+   "id": "w_38ac469c4e",
+   "gloss": "with",
+   "pos": "ADP",
+   "form": "gonk",
+   "ipa": "ɡonk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "I will kill the enemy with my axe.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_747be7d752": {
+   "id": "w_747be7d752",
+   "gloss": "dark",
+   "pos": "ADJ",
+   "form": "zarg",
+   "ipa": "zaɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "Do you fear the dark?",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_b271dbc9c3": {
+   "id": "w_b271dbc9c3",
+   "gloss": "brother",
+   "pos": "N",
+   "form": "tughash",
+   "ipa": "ˈtu.ɣaʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "My brothers did not run from the battle.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_78192446f5": {
+   "id": "w_78192446f5",
+   "gloss": "great",
+   "pos": "ADJ",
+   "form": "shush",
+   "ipa": "ʃuʃ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "My brothers did not run from the battle.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_acadadf5e6": {
+   "id": "w_acadadf5e6",
+   "gloss": "battle",
+   "pos": "N",
+   "form": "shushdutush",
+   "ipa": "ˈʃuʃ.du.tuʃ",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_78192446f5",
+     "w_96b7800ddb"
+    ],
+    "part_glosses": [
+     "great",
+     "fight"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "My brothers did not run from the battle.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_90c6e8b923": {
+   "id": "w_90c6e8b923",
+   "gloss": "from",
+   "pos": "ADP",
+   "form": "id",
+   "ipa": "id",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "My brothers did not run from the battle.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_3e043b2afe": {
+   "id": "w_3e043b2afe",
+   "gloss": "run",
+   "pos": "V",
+   "form": "garkmurz",
+   "ipa": "ˈɡaɾk.muɾz",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "My brothers did not run from the battle.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_e8e9edbefe": {
+   "id": "w_e8e9edbefe",
+   "gloss": "to",
+   "pos": "ADP",
+   "form": "gug",
+   "ipa": "ɡuɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "Give me meat and water.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_06538c3e4f": {
+   "id": "w_06538c3e4f",
+   "gloss": "warrior",
+   "pos": "N",
+   "form": "dutushom",
+   "ipa": "ˈdu.tu.ʃom",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_96b7800ddb"
+    ],
+    "part_glosses": [
+     "fight"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "AGENT"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "The old warriors sang songs of blood and fire.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_ff63a9545a": {
+   "id": "w_ff63a9545a",
+   "gloss": "song",
+   "pos": "N",
+   "form": "dugush",
+   "ipa": "ˈdu.ɡuʃ",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_054ca10fba"
+    ],
+    "part_glosses": [
+     "sing"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "NMLZ"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "The old warriors sang songs of blood and fire.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_e62d9e9284": {
+   "id": "w_e62d9e9284",
+   "gloss": "village",
+   "pos": "N",
+   "form": "guran",
+   "ipa": "ˈɡu.ɾan",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_360498c3c3"
+    ],
+    "part_glosses": [
+     "home"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "COLL"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "They burned 3 villages yesterday.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_de83652e28": {
+   "id": "w_de83652e28",
+   "gloss": "ready",
+   "pos": "ADJ",
+   "form": "beg",
+   "ipa": "beɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "Are you ready for war?",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_8901efb044": {
+   "id": "w_8901efb044",
+   "gloss": "wolf",
+   "pos": "N",
+   "form": "kegho",
+   "ipa": "ˈke.ɣo",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "The warlord's wolves are hungry.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_c08462cec6": {
+   "id": "w_c08462cec6",
+   "gloss": "warlord",
+   "pos": "N",
+   "form": "rastardpot",
+   "ipa": "ˈɾas.taɾd.pot",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_8e6ef994ea",
+     "w_0adce3d47d"
+    ],
+    "part_glosses": [
+     "war",
+     "chief"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "The warlord's wolves are hungry.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_17ee90b5b3": {
+   "id": "w_17ee90b5b3",
+   "gloss": "hungry",
+   "pos": "ADJ",
+   "form": "zamum",
+   "ipa": "ˈza.mum",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "The warlord's wolves are hungry.",
+   "speaker": "player1",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_34b35bab12": {
+   "id": "w_34b35bab12",
+   "gloss": "honor",
+   "pos": "V",
+   "form": "kashok",
+   "ipa": "ˈka.ʃok",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_9739a84ffd"
+    ],
+    "part_glosses": [
+     "honor"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "VBLZ"
+    ],
+    "how": "VBLZ from existing N"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "Honored chief, we bring tribute.",
+   "speaker": "player3",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_e558dc3bcf": {
+   "id": "w_e558dc3bcf",
+   "gloss": "gift",
+   "pos": "N",
+   "form": "pus",
+   "ipa": "pus",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "Honored chief, we bring tribute.",
+   "speaker": "player3",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_5433bbc061": {
+   "id": "w_5433bbc061",
+   "gloss": "tribute",
+   "pos": "N",
+   "form": "potpus",
+   "ipa": "ˈpot.pus",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_0adce3d47d",
+     "w_e558dc3bcf"
+    ],
+    "part_glosses": [
+     "chief",
+     "gift"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "Honored chief, we bring tribute.",
+   "speaker": "player3",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_e37703f8e2": {
+   "id": "w_e37703f8e2",
+   "gloss": "bring",
+   "pos": "V",
+   "form": "'arg",
+   "ipa": "ʔaɾɡ",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "Honored chief, we bring tribute.",
+   "speaker": "player3",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_9aad95b84d": {
+   "id": "w_9aad95b84d",
+   "gloss": "get",
+   "pos": "V",
+   "form": "ghunk",
+   "ipa": "ɣunk",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:56Z",
+   "created_by": "runtime",
+   "source": "lol, I am going to get food. brb",
+   "speaker": "player3",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_021b1a2e12": {
+   "id": "w_021b1a2e12",
+   "gloss": "sell",
+   "pos": "V",
+   "form": "dud",
+   "ipa": "dud",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:57Z",
+   "created_by": "runtime",
+   "source": "The blacksmith sold his best sword to Thrall.",
+   "speaker": "player2",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:57Z",
+   "review_note": "reviewed in demo pass"
+  },
+  "w_8becc10766": {
+   "id": "w_8becc10766",
+   "gloss": "troll",
+   "pos": "N",
+   "form": "gam",
+   "ipa": "ɡam",
+   "etymology": {
+    "type": "root",
+    "how": "fresh root"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:59Z",
+   "created_by": "runtime",
+   "source": "The troll shaman cursed our camp.",
+   "speaker": "p7",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:59Z"
+  },
+  "w_d7c668c0b3": {
+   "id": "w_d7c668c0b3",
+   "gloss": "shaman",
+   "pos": "N",
+   "form": "goznakpekom",
+   "ipa": "ˈɡoz.nak.pe.kom",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_bfb6930163",
+     "w_048e3ea062"
+    ],
+    "part_glosses": [
+     "spirit",
+     "speak"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "AGENT"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:59Z",
+   "created_by": "runtime",
+   "source": "The troll shaman cursed our camp.",
+   "speaker": "p7",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:59Z"
+  },
+  "w_00c2bbfa6e": {
+   "id": "w_00c2bbfa6e",
+   "gloss": "troll shaman",
+   "pos": "N",
+   "form": "gamgoznakpekom",
+   "ipa": "ˈɡam.ɡoz.nak.pe.kom",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_8becc10766",
+     "w_d7c668c0b3"
+    ],
+    "part_glosses": [
+     "troll",
+     "shaman"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "compound of gloss words"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:59Z",
+   "created_by": "runtime",
+   "source": "The troll shaman cursed our camp.",
+   "speaker": "p7",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:59Z"
+  },
+  "w_c584fe279d": {
+   "id": "w_c584fe279d",
+   "gloss": "sleep",
+   "pos": "N",
+   "form": "taktush",
+   "ipa": "ˈtak.tuʃ",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_1fc61d3eb5"
+    ],
+    "part_glosses": [
+     "sleep"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "NMLZ"
+    ],
+    "how": "NMLZ from existing V"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:59Z",
+   "created_by": "runtime",
+   "source": "The troll shaman cursed our camp.",
+   "speaker": "p7",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:59Z"
+  },
+  "w_46a407e13d": {
+   "id": "w_46a407e13d",
+   "gloss": "camp",
+   "pos": "N",
+   "form": "taktushugh",
+   "ipa": "ˈtak.tu.ʃuɣ",
+   "etymology": {
+    "type": "derived",
+    "parts": [
+     "w_c584fe279d"
+    ],
+    "part_glosses": [
+     "sleep"
+    ],
+    "prefixes": [],
+    "suffixes": [
+     "PLACE"
+    ],
+    "how": "decomposition table"
+   },
+   "register": "neutral",
+   "status": "approved",
+   "created_at": "2026-12-05T18:31:59Z",
+   "created_by": "runtime",
+   "source": "The troll shaman cursed our camp.",
+   "speaker": "p7",
+   "aliases": [],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "updated_at": "2026-12-05T18:31:59Z"
+  },
+  "w_77d727ecbe": {
+   "id": "w_77d727ecbe",
+   "gloss": "curse",
+   "pos": "V",
+   "form": "lomnakpek",
+   "ipa": "ˈlom.nak.pek",
+   "etymology": {
+    "type": "compound",
+    "parts": [
+     "w_3b783662af",
+     "w_048e3ea062"
+    ],
+    "part_glosses": [
+     "bad",
+     "speak"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "how": "revised: a curse is bad-speech; makes the word learnable",
+    "note": "a curse is bad-speech; makes the word learnable"
+   },
+   "register": "neutral",
+   "status": "revised",
+   "created_at": "2026-12-05T18:31:59Z",
+   "created_by": "runtime",
+   "source": "The troll shaman cursed our camp.",
+   "speaker": "p7",
+   "aliases": [
+    "rutshokh"
+   ],
+   "rev": 1,
+   "spec_version": "1.0.0",
+   "history": [
+    {
+     "at": "2026-12-05T18:31:59Z",
+     "from": "rutshokh",
+     "to": "lomnakpek",
+     "reason": "a curse is bad-speech; makes the word learnable"
+    }
+   ],
+   "updated_at": "2026-12-05T18:31:59Z"
+  }
+ },
+ "idioms": {
+  "good luck": {
+   "english": "good luck",
+   "entries": [
+    "w_26dcf73854",
+    "w_0474a1826c"
+   ],
+   "literal": "strong blood",
+   "meaning": "orc blessing: may your blood stay strong",
+   "native": "iz gosmur",
+   "pos": "INTJ",
+   "added_at": "2026-12-05T18:31:57Z"
+  }
+ },
+ "slang": {},
+ "updated_at": "2026-12-05T18:31:59Z",
+ "spec_version": "1.0.0"
+}

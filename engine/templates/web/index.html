@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tongueworks · {{LANG_NAME}}</title>
+<style>
+ body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;background:#14110f;color:#eee}
+ h1{font-weight:700;letter-spacing:.5px} textarea,input,select,button{font:inherit;border-radius:8px;border:1px solid #444;background:#1f1b18;color:#eee;padding:10px}
+ textarea{width:100%;box-sizing:border-box;height:90px} button{background:#b5452b;border-color:#b5452b;cursor:pointer;font-weight:600}
+ .row{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}.out{background:#1f1b18;border-radius:10px;padding:14px;margin-top:14px}
+ .native{font-size:1.7em;font-family:'Noto Sans Runic','Segoe UI Historic',serif}.rom{font-size:1.25em;margin:6px 0}
+ .gloss{font-family:ui-monospace,monospace;color:#bbb;font-size:.9em;white-space:pre-wrap}.new{color:#e9a23b;font-size:.9em;margin-top:8px}
+ small{color:#888}
+</style></head><body>
+<h1>{{LANG_NAME}}</h1>
+<small>Tongueworks — type English and press Translate. Unknown words are coined on the spot and saved, so everyone gets the same word.</small>
+<textarea id="t">Hello friend. We attack at dawn!</textarea>
+<div class="row"><select id="r"><option>casual</option><option>formal</option><option>slang</option></select>
+<input id="s" placeholder="speaker id (optional)"><input id="k" placeholder="API key (if required)" type="password">
+<button onclick="go()">Translate</button></div>
+<div id="o"></div>
+<script>
+async function go(){
+  const o=document.getElementById('o');o.innerHTML='…';
+  const h={'Content-Type':'application/json'};const k=document.getElementById('k').value;if(k)h['X-API-Key']=k;
+  try{const res=await fetch('translate',{method:'POST',headers:h,body:JSON.stringify({text:document.getElementById('t').value,register:document.getElementById('r').value,speaker_id:document.getElementById('s').value||null})});
+  const r=await res.json();if(!res.ok){o.textContent=r.error||res.status;return}
+  const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  let g=r.interlinear.map(s=>s.map(w=>esc(w.native)+'\n'+esc(w.gloss)).join('   |   ')).join('\n\n');
+  o.innerHTML=`<div class="out"><div class="native">${esc(r.native)}</div><div class="rom">${esc(r.romanized)}</div><div class="gloss">${esc(r.ipa)}\n\n${g}</div>`+
+   (r.new_words.length?`<div class="new">New words added: ${r.new_words.map(w=>esc(w.gloss)+' = '+esc(w.form)).join(', ')}</div>`:'')+`<small>v${esc(r.version)} · revision ${esc(r.revision)}</small></div>`;
+  }catch(e){o.textContent='error: '+e}
+}
+</script></body></html>

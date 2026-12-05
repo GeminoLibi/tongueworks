@@ -1,0 +1,570 @@
+{
+ "_about": "Global decomposition table: gloss -> parts (modifier-first, English order; the engine flips for head-initial languages). '+LABEL' = derivational affix from spec.morphology.derivation. Languages can override with add-decomp.",
+ "blacksmith": {
+  "pos": "N",
+  "parts": [
+   "fire",
+   "hit",
+   "+AGENT"
+  ]
+ },
+ "smith": {
+  "pos": "N",
+  "parts": [
+   "metal",
+   "hit",
+   "+AGENT"
+  ]
+ },
+ "warrior": {
+  "pos": "N",
+  "parts": [
+   "fight",
+   "+AGENT"
+  ]
+ },
+ "soldier": {
+  "pos": "N",
+  "parts": [
+   "war",
+   "+AGENT"
+  ]
+ },
+ "king": {
+  "pos": "N",
+  "parts": [
+   "great",
+   "chief"
+  ]
+ },
+ "queen": {
+  "pos": "N",
+  "parts": [
+   "great",
+   "chief",
+   "woman"
+  ]
+ },
+ "prince": {
+  "pos": "N",
+  "parts": [
+   "chief",
+   "child"
+  ]
+ },
+ "army": {
+  "pos": "N",
+  "parts": [
+   "warrior",
+   "+COLL"
+  ]
+ },
+ "horde": {
+  "pos": "N",
+  "parts": [
+   "fight",
+   "+COLL"
+  ]
+ },
+ "clan": {
+  "pos": "N",
+  "parts": [
+   "blood",
+   "+COLL"
+  ]
+ },
+ "tribe": {
+  "pos": "N",
+  "parts": [
+   "kin",
+   "+COLL"
+  ]
+ },
+ "family": {
+  "pos": "N",
+  "parts": [
+   "home",
+   "+COLL"
+  ]
+ },
+ "village": {
+  "pos": "N",
+  "parts": [
+   "home",
+   "+COLL"
+  ]
+ },
+ "city": {
+  "pos": "N",
+  "parts": [
+   "great",
+   "village"
+  ]
+ },
+ "forge": {
+  "pos": "N",
+  "parts": [
+   "fire",
+   "+PLACE"
+  ]
+ },
+ "camp": {
+  "pos": "N",
+  "parts": [
+   "sleep",
+   "+PLACE"
+  ]
+ },
+ "throne": {
+  "pos": "N",
+  "parts": [
+   "chief",
+   "sit",
+   "+PLACE"
+  ]
+ },
+ "prison": {
+  "pos": "N",
+  "parts": [
+   "hold",
+   "+PLACE"
+  ]
+ },
+ "temple": {
+  "pos": "N",
+  "parts": [
+   "god",
+   "+PLACE"
+  ]
+ },
+ "grave": {
+  "pos": "N",
+  "parts": [
+   "death",
+   "home"
+  ]
+ },
+ "anvil": {
+  "pos": "N",
+  "parts": [
+   "hit",
+   "stone"
+  ]
+ },
+ "hammer": {
+  "pos": "N",
+  "parts": [
+   "hit",
+   "+INSTR"
+  ]
+ },
+ "weapon": {
+  "pos": "N",
+  "parts": [
+   "kill",
+   "+INSTR"
+  ]
+ },
+ "tool": {
+  "pos": "N",
+  "parts": [
+   "make",
+   "+INSTR"
+  ]
+ },
+ "armor": {
+  "pos": "N",
+  "parts": [
+   "iron",
+   "skin"
+  ]
+ },
+ "helmet": {
+  "pos": "N",
+  "parts": [
+   "head",
+   "shield"
+  ]
+ },
+ "skull": {
+  "pos": "N",
+  "parts": [
+   "head",
+   "bone"
+  ]
+ },
+ "fang": {
+  "pos": "N",
+  "parts": [
+   "sharp",
+   "tooth"
+  ]
+ },
+ "tusk": {
+  "pos": "N",
+  "parts": [
+   "great",
+   "tooth"
+  ]
+ },
+ "claw": {
+  "pos": "N",
+  "parts": [
+   "sharp",
+   "nail"
+  ]
+ },
+ "beard": {
+  "pos": "N",
+  "parts": [
+   "face",
+   "hair"
+  ]
+ },
+ "dragon": {
+  "pos": "N",
+  "parts": [
+   "fire",
+   "snake"
+  ]
+ },
+ "dawn": {
+  "pos": "N",
+  "parts": [
+   "sun",
+   "come"
+  ]
+ },
+ "dusk": {
+  "pos": "N",
+  "parts": [
+   "sun",
+   "die"
+  ]
+ },
+ "tomorrow": {
+  "pos": "ADV",
+  "parts": [
+   "next",
+   "day"
+  ]
+ },
+ "yesterday": {
+  "pos": "ADV",
+  "parts": [
+   "last",
+   "day"
+  ]
+ },
+ "today": {
+  "pos": "ADV",
+  "parts": [
+   "this",
+   "day"
+  ]
+ },
+ "tonight": {
+  "pos": "ADV",
+  "parts": [
+   "this",
+   "night"
+  ]
+ },
+ "victory": {
+  "pos": "N",
+  "parts": [
+   "win",
+   "+NMLZ"
+  ]
+ },
+ "defeat": {
+  "pos": "N",
+  "parts": [
+   "lose",
+   "+NMLZ"
+  ]
+ },
+ "death": {
+  "pos": "N",
+  "parts": [
+   "die",
+   "+NMLZ"
+  ]
+ },
+ "life": {
+  "pos": "N",
+  "parts": [
+   "live",
+   "+NMLZ"
+  ]
+ },
+ "strength": {
+  "pos": "N",
+  "parts": [
+   "strong",
+   "+ABSTR"
+  ]
+ },
+ "courage": {
+  "pos": "N",
+  "parts": [
+   "brave",
+   "+ABSTR"
+  ]
+ },
+ "glory": {
+  "pos": "N",
+  "parts": [
+   "great",
+   "honor"
+  ]
+ },
+ "battle": {
+  "pos": "N",
+  "parts": [
+   "great",
+   "fight"
+  ]
+ },
+ "shaman": {
+  "pos": "N",
+  "parts": [
+   "spirit",
+   "speak",
+   "+AGENT"
+  ]
+ },
+ "priest": {
+  "pos": "N",
+  "parts": [
+   "god",
+   "speak",
+   "+AGENT"
+  ]
+ },
+ "mage": {
+  "pos": "N",
+  "parts": [
+   "magic",
+   "+AGENT"
+  ]
+ },
+ "wizard": {
+  "pos": "N",
+  "parts": [
+   "magic",
+   "+AGENT"
+  ]
+ },
+ "merchant": {
+  "pos": "N",
+  "parts": [
+   "trade",
+   "+AGENT"
+  ]
+ },
+ "thief": {
+  "pos": "N",
+  "parts": [
+   "steal",
+   "+AGENT"
+  ]
+ },
+ "stranger": {
+  "pos": "N",
+  "parts": [
+   "strange",
+   "person"
+  ]
+ },
+ "treasure": {
+  "pos": "N",
+  "parts": [
+   "gold",
+   "+COLL"
+  ]
+ },
+ "money": {
+  "pos": "N",
+  "parts": [
+   "coin",
+   "+COLL"
+  ]
+ },
+ "tribute": {
+  "pos": "N",
+  "parts": [
+   "chief",
+   "gift"
+  ]
+ },
+ "song": {
+  "pos": "N",
+  "parts": [
+   "sing",
+   "+NMLZ"
+  ]
+ },
+ "story": {
+  "pos": "N",
+  "parts": [
+   "tell",
+   "+NMLZ"
+  ]
+ },
+ "speech": {
+  "pos": "N",
+  "parts": [
+   "speak",
+   "+NMLZ"
+  ]
+ },
+ "food": {
+  "pos": "N",
+  "parts": [
+   "eat",
+   "+NMLZ"
+  ]
+ },
+ "question": {
+  "pos": "N",
+  "parts": [
+   "ask",
+   "+NMLZ"
+  ]
+ },
+ "river": {
+  "pos": "N",
+  "parts": [
+   "water",
+   "road"
+  ]
+ },
+ "ocean": {
+  "pos": "N",
+  "parts": [
+   "great",
+   "sea"
+  ]
+ },
+ "hill": {
+  "pos": "N",
+  "parts": [
+   "small",
+   "mountain"
+  ]
+ },
+ "forest": {
+  "pos": "N",
+  "parts": [
+   "tree",
+   "+COLL"
+  ]
+ },
+ "computer": {
+  "pos": "N",
+  "parts": [
+   "count",
+   "+INSTR"
+  ]
+ },
+ "machine": {
+  "pos": "N",
+  "parts": [
+   "work",
+   "+INSTR"
+  ]
+ },
+ "data": {
+  "pos": "N",
+  "parts": [
+   "know",
+   "+COLL"
+  ]
+ },
+ "signal": {
+  "pos": "N",
+  "parts": [
+   "send",
+   "+NMLZ"
+  ]
+ },
+ "error": {
+  "pos": "N",
+  "parts": [
+   "wrong",
+   "+ABSTR"
+  ]
+ },
+ "enemy": {
+  "pos": "N",
+  "parts": [
+   "+ANTI",
+   "friend"
+  ],
+  "only_if": "precision_high"
+ },
+ "humor": {
+  "pos": "N",
+  "parts": [
+   "laugh",
+   "+NMLZ"
+  ]
+ },
+ "outcome": {
+  "pos": "N",
+  "parts": [
+   "end",
+   "+NMLZ"
+  ]
+ },
+ "hero": {
+  "pos": "N",
+  "parts": [
+   "brave",
+   "+AGENT"
+  ]
+ },
+ "coward": {
+  "pos": "N",
+  "parts": [
+   "fear",
+   "+AGENT"
+  ]
+ },
+ "champion": {
+  "pos": "N",
+  "parts": [
+   "win",
+   "+AGENT"
+  ]
+ },
+ "elder": {
+  "pos": "N",
+  "parts": [
+   "old",
+   "+AGENT"
+  ]
+ },
+ "orcling": {
+  "pos": "N",
+  "parts": [
+   "orc",
+   "+DIM"
+  ]
+ },
+ "warlord": {
+  "pos": "N",
+  "parts": [
+   "war",
+   "chief"
+  ]
+ },
+ "battlefield": {
+  "pos": "N",
+  "parts": [
+   "fight",
+   "+PLACE"
+  ]
+ }
+}

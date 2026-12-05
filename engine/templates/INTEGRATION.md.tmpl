@@ -1,0 +1,201 @@
+# Integrating {{LANG_NAME}} with Tongueworks
+
+This Tongueworks package is a small HTTP JSON service. Start it next to your game server (or anywhere your server can reach):
+
+```
+./run.sh                                   # 127.0.0.1:8787
+HOST=0.0.0.0 PORT=8787 CONLANG_API_KEY=change-me ./run.sh   # reachable on your network, key required
+```
+
+**Recommended architecture:** call it from your **game server**, not from player clients. Translate once per
+chat message and broadcast the result. Every player then sees the same text, the API key stays secret, and
+one shared lexicon grows for everybody.
+
+## Endpoints
+
+| Method | Path | Body / query | Returns |
+|---|---|---|---|
+| POST | `/translate` | `{"text": "...", "register": "casual\|formal\|slang", "speaker_id": "optional"}` | `{native, romanized, ipa, gloss, interlinear, new_words, version, revision}` |
+| GET | `/translate?text=...&register=...` | same as above, for quick tests | same |
+| GET | `/lookup?q=sword` | English gloss or native form | `{results:[entry...]}` |
+| GET | `/reverse?text=...` | native text (Latin letters or script) | `{gloss, rough_english, words}` |
+| GET | `/export?format=md\|grammar\|dictionary\|json\|bundle` | | markdown, lexicon JSON, or a sync bundle |
+| GET | `/health` | | `{ok, version, revision, entries, review_queue}` |
+| GET | `/queue`, `/stats` | | review queue and counts |
+| POST | `/sync` | a bundle from the designer bot (signed if `CONLANG_SYNC_KEY` is set) | merge report |
+
+`native` uses the language's own script if it has one (for {{LANG_NAME}}: see GRAMMAR.md). `romanized` is the
+Latin-letter spelling. Show either one, or both.
+
+**Environment variables**
+- `CONLANG_API_KEY`: when set, every endpoint except `/` and `/health` needs the header `X-API-Key: <key>` (or `Authorization: Bearer <key>`).
+- `CONLANG_CORS`: set to `*` or your web origin so browsers may call the API directly (web games, the demo page from another host).
+- `CONLANG_SYNC_KEY`: shared secret for `/sync` bundles (HMAC-SHA256). When it is unset, `/sync` needs the API key or a localhost client.
+- `CONLANG_SYNC_ALLOW_URL=1`: allow `POST /sync {"url": "https://.../bundle.json"}` pulls.
+- `CONLANG_RATE_PER_MIN`: per-IP request budget (default 600).
+- `HOST`, `PORT`, `CONLANG_LANG`.
+
+Writes are concurrency-safe: a lock file plus atomic rename. Many players can coin words at once, and two
+players who coin the same new word get the same form.
+
+## curl
+
+```bash
+curl -s localhost:8787/translate -H 'Content-Type: application/json' \
+  -d '{"text":"We attack at dawn!","speaker_id":"player42"}'
+curl -s 'localhost:8787/lookup?q=sword'
+curl -s 'localhost:8787/export?format=dictionary' > DICTIONARY.md
+# with a key:
+curl -s localhost:8787/translate -H 'X-API-Key: change-me' -H 'Content-Type: application/json' -d '{"text":"gg"}'
+```
+
+## Python (no dependencies)
+
+```python
+import json, urllib.request
+def translate(text, register="casual", speaker_id=None, base="http://127.0.0.1:8787", key=None):
+    req = urllib.request.Request(base + "/translate", method="POST",
+        data=json.dumps({"text": text, "register": register, "speaker_id": speaker_id}).encode(),
+        headers={"Content-Type": "application/json", **({"X-API-Key": key} if key else {})})
+    return json.load(urllib.request.urlopen(req, timeout=5))
+r = translate("Hello friend")
+print(r["native"], "|", r["romanized"], "|", r["gloss"])
+```
+
+Or embed the engine in-process, with no server:
+
+```python
+import sys; sys.path.insert(0, "path/to/{{SLUG}}")
+from conlang import Language
+lang = Language.load("path/to/{{SLUG}}/languages/{{SLUG}}")
+print(lang.translate("Hello friend").romanized)
+```
+
+## JavaScript / Node 18+ (fetch)
+
+```js
+async function translate(text, { register = "casual", speakerId, base = "http://127.0.0.1:8787", key } = {}) {
+  const res = await fetch(`${base}/translate`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", ...(key ? { "X-API-Key": key } : {}) },
+    body: JSON.stringify({ text, register, speaker_id: speakerId }),
+  });
+  if (!res.ok) throw new Error(`conlang ${res.status}`);
+  return res.json(); // { native, romanized, gloss, new_words, ... }
+}
+translate("We attack at dawn!", { speakerId: "p1" }).then(r => console.log(r.romanized));
+```
+
+## Unity (C#, UnityWebRequest)
+
+```csharp
+using System.Collections;
+using System.Text;
+using UnityEngine;
+using UnityEngine.Networking;
+
+[System.Serializable] public class TongueworksReq { public string text; public string register = "casual"; public string speaker_id; }
+[System.Serializable] public class TongueworksRes { public string native; public string romanized; public string gloss; }
+
+public class TongueworksClient : MonoBehaviour {
+    public string baseUrl = "http://127.0.0.1:8787";
+    public string apiKey = "";   // keep keys on your server build, not in shipped clients
+
+    public IEnumerator Translate(string text, string speakerId, System.Action<TongueworksRes> done) {
+        var body = JsonUtility.ToJson(new TongueworksReq { text = text, speaker_id = speakerId });
+        using (var req = new UnityWebRequest(baseUrl + "/translate", "POST")) {
+            req.uploadHandler = new UploadHandlerRaw(Encoding.UTF8.GetBytes(body));
+            req.downloadHandler = new DownloadHandlerBuffer();
+            req.SetRequestHeader("Content-Type", "application/json");
+            if (!string.IsNullOrEmpty(apiKey)) req.SetRequestHeader("X-API-Key", apiKey);
+            yield return req.SendWebRequest();
+            if (req.result == UnityWebRequest.Result.Success)
+                done(JsonUtility.FromJson<TongueworksRes>(req.downloadHandler.text));
+            else Debug.LogWarning("Tongueworks: " + req.error);
+        }
+    }
+}
+// usage: StartCoroutine(client.Translate("Hello friend", "player42", r => chatLabel.text = r.romanized));
+```
+Runic or other script output needs a font that has those glyphs (for example Noto Sans Runic). Otherwise show `romanized`.
+
+## Godot 4 (GDScript, HTTPRequest)
+
+```gdscript
+extends Node
+@export var base_url := "http://127.0.0.1:8787"
+@export var api_key := ""
+signal translated(result: Dictionary)
+
+func translate(text: String, speaker_id := "") -> void:
+	var http := HTTPRequest.new()
+	add_child(http)
+	http.request_completed.connect(func(_r, code, _h, body):
+		if code == 200:
+			translated.emit(JSON.parse_string(body.get_string_from_utf8()))
+		http.queue_free())
+	var headers := ["Content-Type: application/json"]
+	if api_key != "":
+		headers.append("X-API-Key: " + api_key)
+	http.request(base_url + "/translate", headers, HTTPClient.METHOD_POST,
+		JSON.stringify({"text": text, "speaker_id": speaker_id}))
+```
+
+## Lua
+
+**Be clear about which Lua you are in.**
+- **Retail World of Warcraft addons cannot do this live.** The WoW addon sandbox has no outbound HTTP or
+  sockets, so an addon cannot call this server. Two things do work there: (1) ship a static lookup table that
+  you generate from `GET /export?format=json` (or `languages/{{SLUG}}/lexicon.json`) as a `.lua` file. This
+  does word-by-word substitution only: no grammar, and no new words in game. (2) Use an out-of-game companion
+  app that reads SavedVariables or chat logs and translates outside the client.
+- **Private servers / emulators** (for example TrinityCore/AzerothCore with Eluna), **Garry's Mod**, **Roblox** (Luau
+  with `HttpService`, server-side only), **LÖVE** with LuaSocket, and **Defold** all can make HTTP calls. Translate
+  on the server and send the result to chat.
+
+Eluna / any Lua with LuaSocket + a JSON lib (dkjson):
+
+```lua
+local http  = require("socket.http")
+local ltn12 = require("ltn12")
+local json  = require("dkjson")
+
+local function tongueworks_translate(text, speaker_id)
+  local body = json.encode({ text = text, speaker_id = speaker_id })
+  local out = {}
+  local ok, code = http.request{
+    url = "http://127.0.0.1:8787/translate", method = "POST",
+    headers = { ["Content-Type"] = "application/json", ["Content-Length"] = tostring(#body) },
+    source = ltn12.source.string(body), sink = ltn12.sink.table(out) }
+  if code ~= 200 then return nil end
+  return json.decode(table.concat(out))   -- .romanized, .native, .gloss
+end
+```
+
+Roblox (server Script, HttpService enabled; the server must be publicly reachable over HTTPS):
+
+```lua
+local HttpService = game:GetService("HttpService")
+local function translate(text, userId)
+  local res = HttpService:PostAsync("https://your-host.example/translate",
+    HttpService:JSONEncode({ text = text, speaker_id = tostring(userId) }), Enum.HttpContentType.ApplicationJson)
+  return HttpService:JSONDecode(res)
+end
+```
+
+## Keeping the language in sync with its designer bot
+
+The designer bot reviews new words and evolves the grammar. Its changes reach your running server without
+losing words that players coined in the meantime:
+
+1. **Bot pulls player coinages:** `python3 tongueworks.py pull {{SLUG}} --server http://your-host:8787`. This reads
+   `GET /export?format=bundle` and merges the result into the bot's copy.
+2. **Bot reviews** (approve, revise, add idioms) and **pushes** with
+   `CONLANG_SYNC_KEY=... python3 tongueworks.py push {{SLUG}} --server http://your-host:8787`, which posts a signed
+   bundle to `POST /sync`. Instead of pushing, you can host `bundle.json` and send `POST /sync {"url": ...}`.
+
+Merge rules: entries are matched by (English gloss, part of speech). Entries on only one side are kept. When
+both sides have an entry, the more-reviewed one (higher `rev`) wins, and the other form becomes an **alias**,
+so old messages still reverse-translate. Spec (grammar) changes apply when the incoming version is higher.
+
+Back up `languages/{{SLUG}}/lexicon.json`. That file is your language. If you use Docker, mount it as a volume.

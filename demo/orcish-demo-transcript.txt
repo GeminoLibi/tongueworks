@@ -1,0 +1,378 @@
+### 1. onboarding answers -> init + starter lexicon
+traits: warlike, subterranean  (precision +0 -> medium)
+- [warlike] Blunt stops (g, k, d, b) and harsh fricatives (gh, kh, z) dominate; few liquids or glides, so words land like blows.
+- [warlike] Closed, heavy syllables (CVC, CVCC) and initial stress make words short and shoutable across a battlefield.
+- [warlike] Low precision: only two tenses (past / not-past) and four cases. A war-band does not need a future tense to say 'we attack at dawn'.
+- [warlike] No articles, a dropped present-tense copula ('chief strong'), and compounds clipped short.
+- [warlike] Slang is clipped to first syllables, like a war cry ('Lok-tar'), not spelled out as initials.
+- [subterranean] Hard consonant clusters like hammer strikes (rk, rd, zd).
+- [subterranean] Precise enough for craft-lore.
+- [precision] Summed precision +0 -> medium: a balanced, natural-language level of detail.
+
+word order SOV, cases NOM,ACC,GEN,DAT,LOC,INS, tenses PST,PRS,FUT, abbreviation first_syllables
+consonants: k(8) r(8) g(7) d(6) b(4) t(4) z(4) kh(4) m(3) n(3) s(3) gh(3) sh(2) p(1) h(1) l(1) th(1) '(1)
+vowels: a(7) u(7) o(5) e(1) i(1)
+created ./languages/orcish (v1.0.0), seeded 275 words. Next: translate, export, package.
+
+### 2. translations (player1), zero LLM involvement
+EN: Hello friend
+native:     ᚲᚢᛒ ᛗᛚᛁ.
+romanized:  Gas tukh.
+ipa:        /ɡas tux/
+  gas    tukh  
+  hello  friend
+  Hello  friend
+
+EN: The blacksmith forged a sword for the chief.
+native:     ᚲᚢᛈᛇᛚᛈᛉᛇ ᛊᛉᛗ ᛇᚢᛗ ᚲᚺᛜᚢᚲ ᚲᚱᛜᚲᚾᚢᚦᚢᛖ.
+romanized:  Ganmunom pot mat gizag gezgkabash.
+ipa:        /ˈɡan.mu.nom pot mat ˈɡi.zaɡ ˈɡezɡ.ka.baʃ/
+  ganmunom    pot    mat  gizag      gezgkabash
+  blacksmith  chief  for  sword-ACC  forge-PST 
+  blacksmith  chief  for  sword      forge     
+new words (provisional, saved): blacksmith=ganmunom [decomposition table]; for=mat [fresh root]; forge=gezgkab [fresh root]
+
+EN: We attack at dawn!
+native:     ᚲᚢᛁᛏᚢᛒᛚᚲᛉᚲ ᛗᚢᚨ ᚲᛉᛏᚨ!
+romanized:  Gakhrasugog tad gord!
+ipa:        /ˈɡax.ɾa.su.ɡoɡ tad ɡoɾd/
+  gakhrasugog  tad  gord  
+  dawn-LOC     we   attack
+  dawn         We   attack
+
+EN: lol gg
+native:     ᛖᛚᛗᛉᚷ ᛏᛉᛃᚨᛚ.
+romanized:  Shutogh roldu.
+ipa:        /ˈʃu.toɣ ˈɾol.du/
+  shutogh  roldu
+  lol      gg   
+  lol      gg   
+new words (provisional, saved): roar=ogh [fresh root]; laugh out loud=shutzidogh [slang concept (full form)]; lol=shutogh [first_syllables of 'laugh out loud']; fight=dutush [NMLZ from existing V]; good game=roldutush [slang concept (full form)]; gg=roldu [first_syllables of 'good game']
+
+EN: brb
+native:     ᚲᛉᛗᚲᛚᛏᛜ.
+romanized:  Gotgurz.
+ipa:        /ˈɡot.ɡuɾz/
+  gotgurz
+  brb    
+  brb    
+new words (provisional, saved): be right back=gotgurz [slang concept (full form)]; brb=gotgurz [first_syllables of 'be right back']
+
+EN: The chief is strong.
+native:     ᛊᛉᛗ ᚺᛜ.
+romanized:  Pot iz.
+ipa:        /pot iz/
+  pot    iz    
+  chief  strong
+  chief  strong
+
+EN: I will kill the enemy with my axe.
+native:     ᚹᚢᚾ ᚹᚢᚾᛚᚲ ᚲᚢᚾᛏᚢᛏᚲ ᚲᛉᛈᚾ ᛗᛚᛇᛉᚲᚢᚲ ᛈᛉ.
+romanized:  Hak hakug gakrarg gonk tumogag no.
+ipa:        /hak ˈha.kuɡ ˈɡa.kɾaɾɡ ɡonk ˈtu.mo.ɡaɡ no/
+  hak  hakug  gakrarg  gonk  tumogag    no  
+  I    I-GEN  axe      with  enemy-ACC  kill
+  I    I      axe      with  enemy      kill
+new words (provisional, saved): with=gonk [fresh root]
+
+EN: Where is the gold?
+native:     ᚱᛏᛜᚢ ᛁᛚᛈ ᛏᚢᚲ?
+romanized:  Erza khun rag?
+ipa:        /ˈeɾ.za xun ɾaɡ/
+  erza  khun   rag
+  gold  where  q  
+  gold  where  ?  
+
+EN: Do you fear the dark?
+native:     ᚾᚢᛏᚾ ᛜᚢᛏᚲᚢᚲ ᛗᚢᛏᚲᛚᚾ ᛏᚢᚲ?
+romanized:  Kark zargag targuk rag?
+ipa:        /kaɾk ˈzaɾ.ɡaɡ ˈtaɾ.ɡuk ɾaɡ/
+  kark  zargag    targuk  rag
+  you   dark-ACC  fear    q  
+  you   dark      fear    ?  
+new words (provisional, saved): dark=zarg [fresh root]
+
+EN: My brothers did not run from the battle.
+native:     ᚹᚢᚾᛚᚲ ᛗᛚᚷᚢᛖᛚᛜ ᛖᛚᛖᚨᛚᛗᛚᛖ ᚺᚨ ᛃᛚᛁ ᚲᚢᛏᚾᛇᛚᛏᛜᚢᛖ.
+romanized:  Hakug tughashuz shushdutush id lukh garkmurzash.
+ipa:        /ˈha.kuɡ ˈtu.ɣa.ʃuz ˈʃuʃ.du.tuʃ id lux ˈɡaɾk.muɾ.zaʃ/
+  hakug  tughashuz   shushdutush  id    lukh  garkmurzash
+  I-GEN  brother-PL  battle       from  not   run-PST    
+  I      brother     battle       from  not   run        
+new words (provisional, saved): brother=tughash [fresh root]; great=shush [fresh root]; battle=shushdutush [decomposition table]; from=id [fresh root]; run=garkmurz [fresh root]
+
+EN: Give me meat and water.
+native:     ᚹᚢᚾ ᚲᛚᚲ ᚲᚢᛈᚾᚢᚾᛗᚢᚲ ᚾᛚᛁ ᚷᚢᛖᚢᚲ ᚨᛚᛇᚢᛜ.
+romanized:  Hak gug gankaktag kukh ghashag dumaz.
+ipa:        /hak ɡuɡ ˈɡan.kak.taɡ kux ˈɣa.ʃaɡ ˈdu.maz/
+  hak  gug  gankaktag  kukh  ghashag    dumaz   
+  I    to   meat-ACC   and   water-ACC  give-IMP
+  me   to   meat       and   water      give    
+new words (provisional, saved): to=gug [fresh root]
+
+EN: The old warriors sang songs of blood and fire.
+native:     ᚨᛚᛗᛚᛖᛉᛇᛚᛜ ᛈᛉᛗ ᚲᛉᛒᛇᛚᛏᛚᚲ ᚾᛚᛁ ᚲᚢᛈᛚᚲ ᚨᛚᚲᛚᛖᛚᛜᚢᚲ ᚨᛚᚲᚢᛖ.
+romanized:  Dutushomuz not gosmurug kukh ganug dugushuzag dugash.
+ipa:        /ˈdu.tu.ʃo.muz not ˈɡos.mu.ɾuɡ kux ˈɡa.nuɡ ˈdu.ɡu.ʃu.zaɡ ˈdu.ɡaʃ/
+  dutushomuz  not  gosmurug   kukh  ganug     dugushuzag   dugash  
+  warrior-PL  old  blood-GEN  and   fire-GEN  song-PL-ACC  sing-PST
+  warrior     old  blood      and   fire      song         sing    
+new words (provisional, saved): warrior=dutushom [decomposition table]; song=dugush [decomposition table]
+
+EN: They burned 3 villages yesterday.
+native:     ᛗᛚᛈᛜᚢᛈᚾ ᚢᚾ ᚷᚢᚠ ᚲᛚᛏᚢᛈᚢᚲ ᛚᛗᚲᛉᚲᚢᛖ.
+romanized:  Tunzank ak gha' guranag utgogash.
+ipa:        /ˈtun.zank ak ɣaʔ ˈɡu.ɾa.naɡ ˈut.ɡo.ɡaʃ/
+  tunzank    ak    gha'  guranag      utgogash
+  yesterday  they  3     village-ACC  burn-PST
+  yesterday  They  3     village      burn    
+new words (provisional, saved): village=guran [decomposition table]
+
+EN: Grommash is our chief.
+native:     ᚲᛏᛉᛇᚢᛖ ᛗᚢᚨᛚᚲ ᛊᛉᛗ.
+romanized:  Gromash tadug pot.
+ipa:        /ˈɡɾo.maʃ ˈta.duɡ pot/
+  Gromash   tadug   pot  
+  Grommash  we-GEN  chief
+  Grommash  we      chief
+
+EN: Are you ready for war?
+native:     ᚾᚢᛏᚾ ᛏᚢᛒᛗᚢᛏᚨ ᛇᚢᛗ ᚦᚱᚲ ᛏᚢᚲ?
+romanized:  Kark rastard mat beg rag?
+ipa:        /kaɾk ˈɾas.taɾd mat beɡ ɾaɡ/
+  kark  rastard  mat  beg    rag
+  you   war      for  ready  q  
+  you   war      for  ready  ?  
+new words (provisional, saved): ready=beg [fresh root]
+
+EN: The warlord's wolves are hungry.
+native:     ᛏᚢᛒᛗᚢᛏᚨᛊᛉᛗᛚᚲ ᚾᚱᚷᛉᚲᛚᛜ ᛜᚢᛇᛚᛇ.
+romanized:  Rastardpotug keghoguz zamum.
+ipa:        /ˈɾas.taɾd.po.tuɡ ˈke.ɣo.ɡuz ˈza.mum/
+  rastardpotug  keghoguz  zamum 
+  warlord-GEN   wolf-PL   hungry
+  warlord       wolf      hungry
+new words (provisional, saved): wolf=kegho [fresh root]; warlord=rastardpot [decomposition table]; hungry=zamum [fresh root]
+
+EN: Honored chief, we bring tribute.  [formal]
+native:     ᛊᛉᛗᚢᚲ ᚾᚢᛖᛉᚾᚢᛜᚢᚦ ᛗᚢᚨ ᛊᛉᛗᛊᛚᛒᚢᚲ ᚠᚢᛏᚲᚢᚦ.
+romanized:  Potag kashokazab tad potpusag 'argab.
+ipa:        /ˈpo.taɡ ˈka.ʃo.ka.zab tad ˈpot.pu.saɡ ˈʔaɾ.ɡab/
+  potag      kashokazab     tad  potpusag     'argab   
+  chief-ACC  honor-IMP-HON  we   tribute-ACC  bring-HON
+  chief      honor          we   tribute      bring    
+new words (provisional, saved): honor=kashok [VBLZ from existing N]; gift=pus [fresh root]; tribute=potpus [decomposition table]; bring='arg [fresh root]
+
+EN: lol, I am going to get food. brb  [slang]
+native:     ᛖᛚᛗᛉᚷ ᛁᚱᛈᛚᛖᚢᚲ ᚷᛚᛈᚾ. ᚲᛉᛗᚲᛚᛏᛜ.
+romanized:  Shutogh khenushag ghunk. Gotgurz.
+ipa:        /ˈʃu.toɣ ˈxe.nu.ʃaɡ ɣunk/ /ˈɡot.ɡuɾz/
+  shutogh  khenushag  ghunk
+  lol      food-ACC   get  
+  lol      food       get  
+  gotgurz
+  brb    
+  brb    
+new words (provisional, saved): get=ghunk [fresh root]
+
+
+### 3. consistency: a later sentence (different speaker) reusing sword + blacksmith
+EN: The blacksmith sold his best sword to Thrall.
+native:     ᚲᚢᛈᛇᛚᛈᛉᛇ ᛗᚢᛏᚢᛃ ᚲᛚᚲ ᛁᚱᛈᚾᛚᚲ ᚲᚺᛜᚢᚲ ᛏᛉᛃᚱᚨ ᚨᛚᚨᚢᛖ.
+romanized:  Ganmunom Taral gug khenkug gizag roled dudash.
+ipa:        /ˈɡan.mu.nom ˈta.ɾal ɡuɡ ˈxen.kuɡ ˈɡi.zaɡ ˈɾo.led ˈdu.daʃ/
+  ganmunom    Taral   gug  khenkug        gizag      roled      dudash  
+  blacksmith  Thrall  to   he/she/it-GEN  sword-ACC  good-SUPL  sell-PST
+  blacksmith  Thrall  to   he             sword      good       sell    
+new words (provisional, saved): sell=dud [fresh root]
+
+sword (N) = giz /ɡiz/ [root] status=core
+blacksmith (N) = ganmunom /ˈɡan.mu.nom/ [fire + hit + -AGENT] status=provisional
+
+### 4. review queue after the demo
+32 provisional word(s):
+- blacksmith       N     ganmunom       decomposition table                src: The blacksmith forged a sword for the chief. (by player1)
+- fight            N     dutush         NMLZ from existing V               src: lol gg (by player1)
+- for              ADP   mat            fresh root                         src: The blacksmith forged a sword for the chief. (by player1)
+- forge            V     gezgkab        fresh root                         src: The blacksmith forged a sword for the chief. (by player1)
+- gg               INTJ  roldu          first_syllables of 'good game'     src: lol gg (by player1)
+- good game        INTJ  roldutush      slang concept (full form)          src: lol gg (by player1)
+- laugh out loud   INTJ  shutzidogh     slang concept (full form)          src: lol gg (by player1)
+- lol              INTJ  shutogh        first_syllables of 'laugh out loud' src: lol gg (by player1)
+- roar             V     ogh            fresh root                         src: lol gg (by player1)
+- battle           N     shushdutush    decomposition table                src: My brothers did not run from the battle. (by player1)
+- be right back    INTJ  gotgurz        slang concept (full form)          src: brb (by player1)
+- brb              INTJ  gotgurz        first_syllables of 'be right back' src: brb (by player1)
+- bring            V     'arg           fresh root                         src: Honored chief, we bring tribute. (by player3)
+- brother          N     tughash        fresh root                         src: My brothers did not run from the battle. (by player1)
+- dark             ADJ   zarg           fresh root                         src: Do you fear the dark? (by player1)
+- from             ADP   id             fresh root                         src: My brothers did not run from the battle. (by player1)
+- get              V     ghunk          fresh root                         src: lol, I am going to get food. brb (by player3)
+- gift             N     pus            fresh root                         src: Honored chief, we bring tribute. (by player3)
+- great            ADJ   shush          fresh root                         src: My brothers did not run from the battle. (by player1)
+- honor            V     kashok         VBLZ from existing N               src: Honored chief, we bring tribute. (by player3)
+- hungry           ADJ   zamum          fresh root                         src: The warlord's wolves are hungry. (by player1)
+- ready            ADJ   beg            fresh root                         src: Are you ready for war? (by player1)
+- run              V     garkmurz       fresh root                         src: My brothers did not run from the battle. (by player1)
+- song             N     dugush         decomposition table                src: The old warriors sang songs of blood and fire. (by player1)
+- to               ADP   gug            fresh root                         src: Give me meat and water. (by player1)
+- tribute          N     potpus         decomposition table                src: Honored chief, we bring tribute. (by player3)
+- village          N     guran          decomposition table                src: They burned 3 villages yesterday. (by player1)
+- warlord          N     rastardpot     decomposition table                src: The warlord's wolves are hungry. (by player1)
+- warrior          N     dutushom       decomposition table                src: The old warriors sang songs of blood and fire. (by player1)
+- with             ADP   gonk           fresh root                         src: I will kill the enemy with my axe. (by player1)
+- wolf             N     kegho          fresh root                         src: The warlord's wolves are hungry. (by player1)
+- sell             V     dud            fresh root                         src: The blacksmith sold his best sword to Thrall. (by player2)
+
+### 5. AI-style review pass (all through engine commands)
+forge = gangadur [fire + shape]  old forms kept: gezgkab
+{
+ "english": "good luck",
+ "entries": [
+  "w_26dcf73854",
+  "w_0474a1826c"
+ ],
+ "literal": "strong blood",
+ "meaning": "orc blessing: may your blood stay strong",
+ "native": "iz gosmur",
+ "pos": "INTJ",
+ "added_at": "2026-12-05T18:26:20Z"
+}
+{
+ "approved": [
+  "blacksmith",
+  "for",
+  "roar",
+  "laugh out loud",
+  "lol",
+  "fight",
+  "good game",
+  "gg",
+  "be right back",
+  "brb",
+  "with",
+  "dark",
+  "brother",
+  "great",
+  "battle",
+  "from",
+  "run",
+  "to",
+  "warrior",
+  "song",
+  "village",
+  "ready",
+  "wolf",
+  "warlord",
+  "hungry",
+  "honor",
+  "gift",
+  "tribute",
+  "bring",
+  "get",
+  "sell"
+ ]
+}
+EN: The blacksmith forged a sword for the chief.
+native:     ᚲᚢᛈᛇᛚᛈᛉᛇ ᛊᛉᛗ ᛇᚢᛗ ᚲᚺᛜᚢᚲ ᚲᚢᛈᚲᚢᚨᛚᛏᚢᛖ.
+romanized:  Ganmunom pot mat gizag gangadurash.
+ipa:        /ˈɡan.mu.nom pot mat ˈɡi.zaɡ ˈɡan.ɡa.du.ɾaʃ/
+  ganmunom    pot    mat  gizag      gangadurash
+  blacksmith  chief  for  sword-ACC  forge-PST  
+  blacksmith  chief  for  sword      forge      
+
+gloss: blacksmith chief for sword-ACC forge-PST .
+rough English: blacksmith forge (past) sword for chief
+EN: good luck, brothers!
+native:     ᚺᛜ ᚲᛉᛒᛇᛚᛏ ᛗᛚᚷᚢᛖᛚᛜ!
+romanized:  Iz gosmur tughashuz!
+ipa:        /iz ˈɡos.muɾ ˈtu.ɣa.ʃuz/
+  iz         gosmur     tughashuz 
+  strong     blood      brother-PL
+  good luck  good luck  brother   
+
+
+### 6. export + package
+wrote demo/orcish-GRAMMAR-and-DICTIONARY.md (31246 bytes)
+{
+ "language": "Orcish",
+ "slug": "orcish",
+ "version": "1.0.0",
+ "revision": 19,
+ "entries": 307,
+ "idioms": 1,
+ "by_status": {
+  "core": 275,
+  "approved": 31,
+  "revised": 1
+ },
+ "by_pos": {
+  "N": 114,
+  "V": 72,
+  "ADJ": 45,
+  "CONJ": 16,
+  "NUM": 12,
+  "INTJ": 11,
+  "Q": 8,
+  "ADV": 7,
+  "PRON": 6,
+  "DET": 6,
+  "MOD": 4,
+  "ADP": 4,
+  "PART": 2
+ },
+ "by_etymology": {
+  "root": 282,
+  "compound": 14,
+  "derived": 8,
+  "abbrev": 3
+ },
+ "by_register": {
+  "neutral": 301,
+  "casual": 3,
+  "slang": 3
+ },
+ "aliases": 1,
+ "avg_syllables": 1.49,
+ "review_queue": 0,
+ "homophones": 0
+}
+{
+ "homophones": [],
+ "phonotactics": [],
+ "broken_etymology": [],
+ "near_homophones": [
+  "bab 'when' ~ bak 'whose' (Q)",
+  "bar 'wife' ~ bor 'mother' (N)",
+  "bar 'wife' ~ dar 'eye' (N)",
+  "dar 'eye' ~ daz 'iron' (N)",
+  "daz 'iron' ~ saz 'star' (N)",
+  "dud 'sell' ~ dug 'sing' (V)",
+  "dud 'sell' ~ dum 'give' (V)",
+  "dud 'sell' ~ dut 'fight' (V)",
+  "dug 'sing' ~ dum 'give' (V)",
+  "dug 'sing' ~ dut 'fight' (V)",
+  "dum 'give' ~ dut 'fight' (V)",
+  "dut 'fight' ~ rut 'sit' (V)",
+  "gan 'fire' ~ kan 'wing' (N)",
+  "gaz 'fly' ~ taz 'go' (V)",
+  "giz 'sword' ~ goz 'spirit' (N)",
+  "gog 'wide' ~ rog 'dull' (ADJ)",
+  "got 'return' ~ kot 'dig' (V)",
+  "kun 'hear' ~ mun 'hit' (V)",
+  "mag 'that' ~ sag 'some' (DET)",
+  "nit 'full' ~ not 'old' (ADJ)",
+  "pog 'smoke' ~ pot 'chief' (N)",
+  "rat 'ice' ~ sat 'magic' (N)",
+  "rog 'dull' ~ rol 'good' (ADJ)",
+  "ruk 'vomit' ~ rut 'sit' (V)",
+  "sat 'magic' ~ saz 'star' (N)"
+ ],
+ "queue": 0
+}
+{
+ "dir": "./packages/orcish",
+ "zip": "./packages/orcish.zip",
+ "zip_bytes": 102987,
+ "merged_from_previous_package": null
+}

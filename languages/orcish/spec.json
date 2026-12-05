@@ -1,0 +1,323 @@
+{
+ "culture": "Clan-based orc war-bands of the red steppes. They value strength, honor and loud deeds. They raid, forge crude iron, and settle disputes by fighting. Speech is shouted across battlefields and around forge-fires; elders keep oral sagas.",
+ "traits": [
+  "warlike"
+ ],
+ "phonology": {
+  "consonants": {
+   "p": 1,
+   "b": 4,
+   "t": 4,
+   "d": 4,
+   "k": 6,
+   "g": 6,
+   "m": 3,
+   "n": 3,
+   "s": 3,
+   "z": 3,
+   "sh": 2,
+   "h": 1,
+   "r": 6,
+   "l": 1,
+   "gh": 3,
+   "kh": 2,
+   "'": 1
+  },
+  "vowels": {
+   "a": 6,
+   "e": 1,
+   "i": 1,
+   "o": 4,
+   "u": 5
+  },
+  "templates": {
+   "CV": 2,
+   "CVC": 8,
+   "VC": 1,
+   "CVCC": 2
+  },
+  "coda_exclude": [
+   "h",
+   "w",
+   "y",
+   "j",
+   "ch"
+  ],
+  "onset_exclude": [
+   "ng"
+  ],
+  "onset_clusters": [
+   "gr",
+   "kr",
+   "br",
+   "dr",
+   "gn"
+  ],
+  "coda_clusters": [
+   "rk",
+   "rg",
+   "rz",
+   "nk",
+   "kt",
+   "rd",
+   "zg"
+  ],
+  "bans": [],
+  "allow_hiatus": false,
+  "no_geminates": true,
+  "stress": "initial",
+  "script": "runic",
+  "root_syllables": {
+   "1": 6,
+   "2": 4
+  },
+  "affix_shapes": {
+   "suffix": {
+    "VC": 6
+   },
+   "prefix": {
+    "CV": 3
+   }
+  },
+  "script_map": {
+   "'": "ᚠ",
+   "a": "ᚢ",
+   "b": "ᚦ",
+   "d": "ᚨ",
+   "e": "ᚱ",
+   "g": "ᚲ",
+   "gh": "ᚷ",
+   "h": "ᚹ",
+   "i": "ᚺ",
+   "k": "ᚾ",
+   "kh": "ᛁ",
+   "l": "ᛃ",
+   "m": "ᛇ",
+   "n": "ᛈ",
+   "o": "ᛉ",
+   "p": "ᛊ",
+   "r": "ᛏ",
+   "s": "ᛒ",
+   "sh": "ᛖ",
+   "t": "ᛗ",
+   "u": "ᛚ",
+   "z": "ᛜ"
+  },
+  "script_separator": " "
+ },
+ "morphology": {
+  "typology": "agglutinative",
+  "alignment": "nominative-accusative",
+  "precision": "low",
+  "cases": [
+   "NOM",
+   "ACC",
+   "GEN",
+   "LOC"
+  ],
+  "numbers": [
+   "SG",
+   "PL"
+  ],
+  "plural_after_numerals": false,
+  "tenses": [
+   "PST",
+   "NPST"
+  ],
+  "aspects": [],
+  "moods": [
+   "IMP"
+  ],
+  "evidentials": [],
+  "agreement": "none",
+  "negation": "particle",
+  "articles": "none",
+  "copula": "zero_present",
+  "gender_pronouns": false,
+  "derivation": [
+   "AGENT",
+   "ABSTR",
+   "PRIV",
+   "PROP",
+   "NMLZ",
+   "VBLZ",
+   "ADJZ",
+   "PLACE",
+   "INSTR",
+   "COLL",
+   "DIM",
+   "AUG",
+   "ADV",
+   "COMP",
+   "SUPL",
+   "PASS",
+   "INF",
+   "ANTI",
+   "POT"
+  ],
+  "number_base": 10,
+  "compound_head": "final",
+  "compound_clip": true,
+  "max_compound_syllables": 3,
+  "affixes": {
+   "ACC": {
+    "form": "ag",
+    "side": "suffix"
+   },
+   "GEN": {
+    "form": "ug",
+    "side": "suffix"
+   },
+   "LOC": {
+    "form": "og",
+    "side": "suffix"
+   },
+   "PL": {
+    "form": "uz",
+    "side": "suffix"
+   },
+   "PST": {
+    "form": "ash",
+    "side": "suffix"
+   },
+   "IMP": {
+    "form": "az",
+    "side": "suffix"
+   },
+   "AGENT": {
+    "form": "om",
+    "side": "suffix"
+   },
+   "ABSTR": {
+    "form": "od",
+    "side": "suffix"
+   },
+   "PRIV": {
+    "form": "ar",
+    "side": "suffix"
+   },
+   "PROP": {
+    "form": "on",
+    "side": "suffix"
+   },
+   "NMLZ": {
+    "form": "ush",
+    "side": "suffix"
+   },
+   "VBLZ": {
+    "form": "ok",
+    "side": "suffix"
+   },
+   "ADJZ": {
+    "form": "ud",
+    "side": "suffix"
+   },
+   "PLACE": {
+    "form": "ugh",
+    "side": "suffix"
+   },
+   "INSTR": {
+    "form": "al",
+    "side": "suffix"
+   },
+   "COLL": {
+    "form": "an",
+    "side": "suffix"
+   },
+   "DIM": {
+    "form": "agh",
+    "side": "suffix"
+   },
+   "AUG": {
+    "form": "osh",
+    "side": "suffix"
+   },
+   "ADV": {
+    "form": "at",
+    "side": "suffix"
+   },
+   "COMP": {
+    "form": "ik",
+    "side": "suffix"
+   },
+   "SUPL": {
+    "form": "ed",
+    "side": "suffix"
+   },
+   "PASS": {
+    "form": "u'",
+    "side": "suffix"
+   },
+   "INF": {
+    "form": "uk",
+    "side": "suffix"
+   },
+   "ANTI": {
+    "form": "sa",
+    "side": "prefix"
+   },
+   "POT": {
+    "form": "ep",
+    "side": "suffix"
+   },
+   "HON": {
+    "form": "ab",
+    "side": "suffix"
+   }
+  },
+  "zero": [
+   "3SG",
+   "NOM",
+   "NPST",
+   "SG"
+  ]
+ },
+ "syntax": {
+  "word_order": "SOV",
+  "time_first": true,
+  "question": "particle_final",
+  "wh_front": false,
+  "adjective": "after",
+  "adposition": "postposition",
+  "genitive": "before",
+  "numeral": "before",
+  "determiner": "before",
+  "modal_position": "after_verb",
+  "negation_position": "before_verb"
+ },
+ "register": {
+  "levels": [
+   "casual",
+   "formal",
+   "slang"
+  ],
+  "formal": {
+   "pronoun": false,
+   "verb_affix": true
+  },
+  "abbreviation": "first_syllables"
+ },
+ "recommendation_rationale": [
+  "[warlike] Blunt stops (g, k, d, b) and harsh fricatives (gh, kh, z) dominate; few liquids or glides, so words land like blows.",
+  "[warlike] Closed, heavy syllables (CVC, CVCC) and initial stress make words short and shoutable across a battlefield.",
+  "[warlike] Low precision: only two tenses (past / not-past) and four cases. A war-band does not need a future tense to say 'we attack at dawn'.",
+  "[warlike] No articles, a dropped present-tense copula ('chief strong'), and compounds clipped short.",
+  "[warlike] Slang is clipped to first syllables, like a war cry ('Lok-tar'), not spelled out as initials.",
+  "[precision] Summed precision -1 -> low: few obligatory distinctions; context does the work; blunt and fast to say."
+ ],
+ "name": "Orcish",
+ "notes": {
+  "rationale": [
+   "Onboarding choice: kept the engine's warlike recommendations; the user asked for blunt, shoutable words and runic script."
+  ],
+  "examples": [
+   "We attack at dawn!",
+   "The chief is strong.",
+   "The blacksmith forged a sword for the chief."
+  ]
+ },
+ "slug": "orcish",
+ "version": "1.0.0",
+ "engine_version": "1.0.0",
+ "created_at": "2026-12-05T18:31:55Z"
+}
